@@ -8,15 +8,15 @@ Add a custom crew console button that runs a function.
 "string"-> Relay, Helms, Weapons, Engineering (also shows on Engineering+), Single (Single Pilot)  
 note: invalid-> Science, DamageControl, Tactical, Operations
 
-#2) string name -> Internal script object name of the button. <br>
+#2) _string name _-> Internal script object name of the button. <br>
 Useful for removal of button via script. (See PlayerSpaceship:removeCustom(string name))
 "string" <br>
 note: all buttons must have unique names.
 
-#3) string caption -> Button Label as seen in game in all caps. <br>
+#3) _string caption_ -> Button Label as seen in game in all caps. <br>
 "string"
 
-#4) ScriptSimpleCallback callback -> The next lines are what the button does.<br>
+#4) _ScriptSimpleCallback callback_ -> The next lines are what the button does.<br>
 function() <br>
 Your script here  <br>
 end)  <br>
