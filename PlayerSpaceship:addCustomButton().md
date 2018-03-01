@@ -1,0 +1,37 @@
+**:addCustomButton(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)**
+
+**DESCRIPTION:** <br>
+Add a custom crew console button that runs a function.
+
+**PARAMETERS:** <br>
+#1) _ECrewPosition position_ -> what console gets the button. <br>
+"string"-> Relay, Helms, Weapons, Engineering (also shows on Engineering+), Single (Single Pilot)  
+note: invalid-> Science, DamageControl, Tactical, Operations
+
+#2) string name -> Internal script object name of the button. <br>
+Useful for removal of button via script. (See PlayerSpaceship:removeCustom(string name))
+"string" <br>
+note: all buttons must have unique names.
+
+#3) string caption -> Button Label as seen in game in all caps. <br>
+"string"
+
+#4) ScriptSimpleCallback callback -> The next lines are what the button does.<br>
+function() <br>
+Your script here  <br>
+end)  <br>
+
+**EXAMPLE SCRIPT:** <br>
+
+`//Will display a button (WINGMEN ON ME) on the single pilot console to order CPU fighters to defend player.` <br>
+
+`playerFighter = PlayerSpaceship():setFaction("Human Navy"):setTemplate("Atlantis"):setCallSign("Apollo"):setPosition(0, 0)` <br>
+`cpuFighter1 = CpuShip():setFaction("Human Navy"):setTemplate("MT52 Hornet"):setScanned(true):setPosition(0, 1000)` <br>
+`cpuFighter2 = CpuShip():setFaction("Human Navy"):setTemplate("MT52 Hornet"):setScanned(true):setPosition(1000, 1)` <br>
+`cpuFighter3 = CpuShip():setFaction("Human Navy"):setTemplate("MT52 Hornet"):setScanned(true):setPosition(1000, 1000)` <br>
+
+`playerFighter:addCustomButton("Single", "defendPlayerButton", "Wingmen ON ME", function()` <br>
+`cpuFighter1:orderDefendTarget(Player)` <br>
+`cpuFighter2:orderDefendTarget(Player)` <br>
+`cpuFighter3:orderDefendTarget(Player)` <br>
+`end)`
