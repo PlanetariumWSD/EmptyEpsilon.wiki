@@ -1,1 +1,1 @@
-[https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Objects,-Attributes-and-Functions](Script Reference)
+[Script Reference](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Objects,-Attributes-and-Functions)
