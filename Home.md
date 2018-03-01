@@ -1,1 +1,5 @@
-Welcome to the EmptyEpsilon wiki!
+Welcome to our fork of Empty Epsilon.
+We are a planetarium in a high school in the United States.
+This is a student project and it's mission is to make mission writing easier for other students and for everyone else.
+
+Mission Script Guide
