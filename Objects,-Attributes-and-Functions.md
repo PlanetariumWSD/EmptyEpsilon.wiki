@@ -1,21 +1,7 @@
 As a working start, our table of contents is simply the Script_Reference.html found in the root of the game.
 The goal is to create sub pages to describe each entry in detail with sample code.
 
-# Header 1
-
-## Header 2
-
-### Header 3
-
-
-**addGMFunction** <br>
-addGMFunction(name, function) Add a function that can be called from the GM console. This can be used to create helper scripts for the GM. Or to give the GM console certain control over the scenario.
-
-removeGMFunction <br>
-        removeGMFunction(name) Remove a function from the GM console
-
-
-<!doctype html><html lang="us"><head><meta charset="utf-8"><title>EmptyEpsilon - Scripting documentation</title><link href="http://daid.github.io/EmptyEpsilon/jquery-ui.min.css" rel="stylesheet"><link href="http://daid.github.io/EmptyEpsilon/main.css" rel="stylesheet"></head><body><div class="ui-widget ui-widget-content ui-corner-all"><h1>Info</h1>This is the EmptyEpsilon script reference for this version of EmptyEpsilon. By no means this is a guide to help you scripting, you should check <a href="http://emptyepsilon.org/">emptyepsilon.org</a> for the guide on scripting.As well as check the already existing scenario and ship data files on how to get started.</div><div class="ui-widget ui-widget-content ui-corner-all"><h2>Objects</h2><ul><li><a href="#class_FactionInfo">FactionInfo</a>
+<div class="ui-widget ui-widget-content ui-corner-all"><h2>Objects</h2><ul><li><a href="#class_FactionInfo">FactionInfo</a>
 <li><a href="#class_ModelData">ModelData</a>
 <li><a href="#class_Script">Script</a>
 <li><a href="#class_ScienceDatabase">ScienceDatabase</a>
