@@ -1,3 +1,19 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## TutorialGame
-<div>The TutorialGame object is normally never created. And it only used to setup the special tutorial level. It contains functions to assist in explaining the game, but do not work outside of the tutorial.</div><dl><dt>TutorialGame:setPlayerShip(P&lt;PlayerSpaceship> ship)</dt><dd></dd><dt>TutorialGame:switchViewToMainScreen()</dt><dd></dd><dt>TutorialGame:switchViewToTactical()</dt><dd></dd><dt>TutorialGame:switchViewToLongRange()</dt><dd></dd><dt>TutorialGame:switchViewToScreen(int n)</dt><dd></dd><dt>TutorialGame:showMessage(string message, bool show_next)</dt><dd></dd><dt>TutorialGame:setMessageToTopPosition()</dt><dd></dd><dt>TutorialGame:setMessageToBottomPosition()</dt><dd></dd><dt>TutorialGame:onNext(ScriptSimpleCallback callback)</dt><dd></dd><dt>TutorialGame:finish()</dt><dd></dd><dt>TutorialGame:isValid()</dt><dd>Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.</dd><dt>TutorialGame:typeName()</dt><dd>Returns the class name of this object.</dd><dt>TutorialGame:destroy()</dt><dd>Removes this object from the game.</dd></dl></div>
+The TutorialGame object is normally never created. And it only used to setup the special tutorial level. It contains functions to assist in explaining the game, but do not work outside of the tutorial.
+TutorialGame:setPlayerShip(P<PlayerSpaceship> ship)
+TutorialGame:switchViewToMainScreen()
+TutorialGame:switchViewToTactical()
+TutorialGame:switchViewToLongRange()
+TutorialGame:switchViewToScreen(int n)
+TutorialGame:showMessage(string message, bool show_next)
+TutorialGame:setMessageToTopPosition()
+TutorialGame:setMessageToBottomPosition()
+TutorialGame:onNext(ScriptSimpleCallback callback)
+TutorialGame:finish()
+TutorialGame:isValid()
+Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.
+TutorialGame:typeName()
+Returns the class name of this object.
+TutorialGame:destroy()
+Removes this object from the game.
