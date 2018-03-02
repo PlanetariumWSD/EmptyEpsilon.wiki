@@ -1,6 +1,6 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## SpaceShip
-Subclass of: ShipTemplateBasedObject
+Subclass of: ShipTemplateBasedObject <br><br>
 SpaceShip:isFriendOrFoeIdentified()
 SpaceShip:isFullyScanned()
 SpaceShip:isFriendOrFoeIdentifiedBy(P<SpaceObject> other)
