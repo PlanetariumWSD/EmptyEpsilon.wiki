@@ -12,8 +12,7 @@ Description Here:<br><br>
 FactionInfo:setFriendly(P<FactionInfo> other)<br>
 Description Here:<br><br>
 FactionInfo:isValid()<br>
-Description Here:<br><br>
-Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.
+Description Here: Check is this is still looking at a valid object. Returns false when the ojects that this variable references is destroyed.<br><br>
 FactionInfo:typeName()<br>
 Description Here: Returns the class name of this object.<br><br>
 FactionInfo:destroy()<br>
