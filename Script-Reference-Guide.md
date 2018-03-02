@@ -1,5 +1,6 @@
 As a working start, our table of contents is simply the Script_Reference.html found in the root of the game.
-The goal is to create sub pages to describe each entry in detail with sample code.<br>
+The goal is to create sub pages to describe each entry in detail with sample code.
+
 **§**= Reference for modding game, not used in mission scripting.
 ## Functions
 [Functions](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Functions)
