@@ -2,6 +2,8 @@
 ## PlayerSpaceship
 
 PlayerSpaceship:getWaypoint(int index) <br>
+Description here <br>
+
 PlayerSpaceship:getWaypointCount() <br>
 PlayerSpaceship:getAlertLevel() <br>
 PlayerSpaceship:setShieldsActive(bool active) <br>
