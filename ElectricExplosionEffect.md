@@ -1,3 +1,5 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## ElectricExplosionEffect
-<div> ElectricExplosionEffect is a visible electrical explosion, as seen from EMP missiles Example: ElectricExplosionEffect():setPosition(500,5000):setSize(20)</div>Subclass of: <a href="#class_SpaceObject">SpaceObject</a><dl><dt>ElectricExplosionEffect:setSize(float size)</dt><dd></dd></dl></div>
+Subclass of: SpaceObject
+ElectricExplosionEffect is a visible electrical explosion, as seen from EMP missiles Example: ElectricExplosionEffect():setPosition(500,5000):setSize(20)
+ElectricExplosionEffect:setSize(float size)
