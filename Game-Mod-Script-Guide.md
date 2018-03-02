@@ -1,3 +1,5 @@
+As a working start, our table of contents is simply the start up game mod portions of the Script_Reference.html found in the root of the game. The goal is to create sub pages to describe each entry in detail with sample code.
+
 ### Table of Contents
 <li><a href="#class_FactionInfo">FactionInfo</a>
 <li><a href="#class_ModelData">ModelData</a>
