@@ -1,0 +1,1 @@
+<div></div>Subclass of: <a href="#class_ShipTemplateBasedObject">ShipTemplateBasedObject</a><dl></dl></div>
