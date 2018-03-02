@@ -1,7 +1,7 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## PlayerSpaceship
 
-PlayerSpaceship:getWaypoint(int index) <br>
+**PlayerSpaceship:getWaypoint(int index) **<br>
 Description here <br>
 
 PlayerSpaceship:getWaypointCount() <br>
