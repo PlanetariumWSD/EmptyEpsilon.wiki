@@ -4,4 +4,4 @@ This is a student project and it's mission is to make mission writing easier for
 
 **[Mission Script Guide](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Mission-Script-Guide)**
 
-**[Game Start Mod Script Guide](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Game-Start-Mod-Script-Guide)**
+**[Game Mod Script Guide](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Game-Start-Mod-Script-Guide)**
