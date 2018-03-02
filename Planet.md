@@ -1,3 +1,12 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## Planet
-<div>Subclass of: <a href="#class_SpaceObject">SpaceObject</a><dl><dt>Planet:setPlanetAtmosphereColor(float r, float g, float b)</dt><dd></dd><dt>Planet:setPlanetAtmosphereTexture(string texture_name)</dt><dd></dd><dt>Planet:setPlanetSurfaceTexture(string texture_name)</dt><dd></dd><dt>Planet:setPlanetCloudTexture(string texture_name)</dt><dd></dd><dt>Planet:setPlanetRadius(float size)</dt><dd></dd><dt>Planet:setPlanetCloudRadius(float size)</dt><dd></dd><dt>Planet:setDistanceFromMovementPlane(float distance_from_movement_plane)</dt><dd></dd><dt>Planet:setAxialRotationTime(float time)</dt><dd></dd><dt>Planet:setOrbit(P&lt;SpaceObject> target, float orbit_time)</dt><dd></dd></dl></div>
+Subclass of: SpaceObject
+Planet:setPlanetAtmosphereColor(float r, float g, float b)
+Planet:setPlanetAtmosphereTexture(string texture_name)
+Planet:setPlanetSurfaceTexture(string texture_name)
+Planet:setPlanetCloudTexture(string texture_name)
+Planet:setPlanetRadius(float size)
+Planet:setPlanetCloudRadius(float size)
+Planet:setDistanceFromMovementPlane(float distance_from_movement_plane)
+Planet:setAxialRotationTime(float time)
+Planet:setOrbit(P<SpaceObject> target, float orbit_time)
