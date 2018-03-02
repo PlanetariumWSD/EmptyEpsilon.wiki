@@ -1,4 +1,4 @@
-As a working start, our table of contents is simply the Script_Reference.html found in the root of the game.
+As a working start, our table of contents is simply the mission script portions of the Script_Reference.html found in the root of the game.
 The goal is to create sub pages to describe each entry in detail with sample code.
 
 <div class="ui-widget ui-widget-content ui-corner-all"><h2>Objects</h2><ul><li><a href="#class_FactionInfo">FactionInfo</a>
