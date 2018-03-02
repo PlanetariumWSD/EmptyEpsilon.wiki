@@ -2,4 +2,85 @@
 
 ## SpaceObject
 
-<div> The SpaceObject is the base for every object which can be seen in space. General properties can read and set for each object. Each object has a position, rotation and collision shape.</div><dl><dt>SpaceObject:setPosition(sf::Vector2f v)</dt><dd> Set the position of this object in 2D space, in meters</dd><dt>SpaceObject:setRotation(float angle)</dt><dd> Sets the absolute rotation of this object. In degrees.</dd><dt>SpaceObject:getPosition()</dt><dd> Gets the position of this object, returns x, y Example: local x, y = obj:getPosition()</dd><dt>SpaceObject:getRotation()</dt><dd> Gets the rotation of this object. In degrees. 0 degrees is pointing to the right of the world. So this does not match the heading of a ship. The value returned here can also go below 0 degrees or higher then 360 degrees, there is no limiting on the rotation.</dd><dt>SpaceObject:getHeading()</dt><dd> Get the heading of this object, in the range of 0 to 360. The heading is 90 degrees off from the rotation.</dd><dt>SpaceObject:setHeading(float heading)</dt><dd></dd><dt>SpaceObject:getVelocity()</dt><dd> Gets the velocity of the object, in 2D space, in meters/second</dd><dt>SpaceObject:getAngularVelocity()</dt><dd> Gets the rotational velocity of the object, in degree/second</dd><dt>SpaceObject:setFaction(string faction_name)</dt><dd> Sets the faction to which this object belongs. Requires a string as input.</dd><dt>SpaceObject:getFaction()</dt><dd> Gets the faction name to which this object belongs.</dd><dt>SpaceObject:setFactionId(unsigned int faction_id)</dt><dd> Sets the faction to which this object belongs. Requires a index in the faction list.</dd><dt>SpaceObject:getFactionId()</dt><dd> Gets the index in the faction list from this object. Can be used in combination with setFactionId to make sure two objects have the same faction. Example: other:setFactionId(obj:getFactionId())</dd><dt>SpaceObject:setCommsScript(string script_name)</dt><dd></dd><dt>SpaceObject:setCommsFunction(ScriptSimpleCallback callback)</dt><dd></dd><dt>SpaceObject:isEnemy(P&lt;SpaceObject> obj)</dt><dd></dd><dt>SpaceObject:isFriendly(P&lt;SpaceObject> obj)</dt><dd></dd><dt>SpaceObject:setCallSign(string new_callsign)</dt><dd> Set a custom callsign for this object. Objects get assigned random callsigns at creation, but you can overrule this from scenario scripts.</dd><dt>SpaceObject:getCallSign()</dt><dd></dd><dt>SpaceObject:areEnemiesInRange(float range)</dt><dd></dd><dt>SpaceObject:getObjectsInRange(float range)</dt><dd></dd><dt>SpaceObject:setReputationPoints(float amount)</dt><dd> Sets the reputation to a value.</dd><dt>SpaceObject:getReputationPoints()</dt><dd> Return the current amount of reputation points.</dd><dt>SpaceObject:takeReputationPoints(float amount)</dt><dd> Take a certain amount of reputation points, returns true when there are enough points to take. Returns false when there are not enough points and does not lower the points.</dd><dt>SpaceObject:addReputationPoints(float amount)</dt><dd> Add a certain amount of reputation points.</dd><dt>SpaceObject:getSectorName()</dt><dd> Get the name of the sector this object is in (A4 for example)</dd><dt>SpaceObject:openCommsTo(P&lt;PlayerSpaceship> target)</dt><dd> Hail a player ship from this object. The ship will get a notification and can accept or deny the hail. Warning/ToFix: If the player refuses the hail, no feedback is given to the script in any way. Return true when the hail is enabled with succes. Returns false when the target player cannot be hailed right now (because it's already communicating with something else)</dd><dt>SpaceObject:sendCommsMessage(P&lt;PlayerSpaceship> target, string message)</dt><dd> Hail a player ship from this object. The ship will get a notification and can accept or deny the hail. Warning/ToFix: If the player refuses the hail, no feedback is given to the script in any way. Return true when the hail is enabled with succes. Returns false when the target player cannot be hailed right now (because it's already communicating with something else) This function will display the message given as parameter when the hail is answered.</dd><dt>SpaceObject:takeDamage(float damage_amount, DamageInfo info)</dt><dd> Let this object take damage, the DamageInfo parameter can be empty, or a string which indicates if it's energy, kinetic or emp damage.</dd><dt>SpaceObject:setDescription(string description)</dt><dd> Set the description of this object. The description is visible on the Science station.</dd><dt>SpaceObject:setDescriptionForScanState(EScannedState state, string description)</dt><dd></dd><dt>SpaceObject:getDescription(getScannedStateFor(obj)</dt><dd></dd><dt>SpaceObject:setDescriptions(string unscanned_description, string scanned_description)</dt><dd> Sets the description of this object in scanned and unscanned states. First parameter is the description in unscanned state, while the 2nd parameter is in scanned state.</dd><dt>SpaceObject:setRadarSignatureInfo(float grav, float elec, float bio)</dt><dd> Set the radar signature of this object. Objects' signatures create noise on the Science station's raw radar signal ring.</dd><dt>SpaceObject:getRadarSignatureGravity()</dt><dd></dd><dt>SpaceObject:getRadarSignatureElectrical()</dt><dd></dd><dt>SpaceObject:getRadarSignatureBiological()</dt><dd></dd><dt>SpaceObject:scanningComplexity(P&lt;SpaceObject> target)</dt><dd>Get the scanning complexity of this object (amount of bars in the minigame)</dd><dt>SpaceObject:scanningChannelDepth(P&lt;SpaceObject> target)</dt><dd>Get the scanning depth of this object (number of minigames to complete)</dd><dt>SpaceObject:setScanningParameters(int complexity, int depth)</dt><dd>Set the scanning complexity and depth for this object.</dd><dt>SpaceObject:isScanned()</dt><dd>[DEPRICATED] Check if this object is scanned already.</dd><dt>SpaceObject:isScannedBy(P&lt;SpaceObject> obj)</dt><dd> Check if this object is scanned by the faction of another object</dd><dt>SpaceObject:isScannedByFaction(string faction)</dt><dd> Check if this object is scanned by another faction</dd><dt>SpaceObject:setScanned(bool scanned)</dt><dd> Set if this object is scanned or not by every faction.</dd><dt>SpaceObject:setScannedByFaction(string faction_name, bool scanned)</dt><dd> Set if this object is scanned or not by a particular faction.</dd><dt>SpaceObject:isValid()</dt><dd>Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.</dd><dt>SpaceObject:typeName()</dt><dd>Returns the class name of this object.</dd><dt>SpaceObject:destroy()</dt><dd>Removes this object from the game.</dd></dl></div>
+The SpaceObject is the base for every object which can be seen in space. General properties can read and set for each object. Each object has a position, rotation and collision shape.
+SpaceObject:setPosition(sf::Vector2f v)
+Set the position of this object in 2D space, in meters
+SpaceObject:setRotation(float angle)
+Sets the absolute rotation of this object. In degrees.
+SpaceObject:getPosition()
+Gets the position of this object, returns x, y Example: local x, y = obj:getPosition()
+SpaceObject:getRotation()
+Gets the rotation of this object. In degrees. 0 degrees is pointing to the right of the world. So this does not match the heading of a ship. The value returned here can also go below 0 degrees or higher then 360 degrees, there is no limiting on the rotation.
+SpaceObject:getHeading()
+Get the heading of this object, in the range of 0 to 360. The heading is 90 degrees off from the rotation.
+SpaceObject:setHeading(float heading)
+SpaceObject:getVelocity()
+Gets the velocity of the object, in 2D space, in meters/second
+SpaceObject:getAngularVelocity()
+Gets the rotational velocity of the object, in degree/second
+SpaceObject:setFaction(string faction_name)
+Sets the faction to which this object belongs. Requires a string as input.
+SpaceObject:getFaction()
+Gets the faction name to which this object belongs.
+SpaceObject:setFactionId(unsigned int faction_id)
+Sets the faction to which this object belongs. Requires a index in the faction list.
+SpaceObject:getFactionId()
+Gets the index in the faction list from this object. Can be used in combination with setFactionId to make sure two objects have the same faction. Example: other:setFactionId(obj:getFactionId())
+SpaceObject:setCommsScript(string script_name)
+SpaceObject:setCommsFunction(ScriptSimpleCallback callback)
+SpaceObject:isEnemy(P<SpaceObject> obj)
+SpaceObject:isFriendly(P<SpaceObject> obj)
+SpaceObject:setCallSign(string new_callsign)
+Set a custom callsign for this object. Objects get assigned random callsigns at creation, but you can overrule this from scenario scripts.
+SpaceObject:getCallSign()
+SpaceObject:areEnemiesInRange(float range)
+SpaceObject:getObjectsInRange(float range)
+SpaceObject:setReputationPoints(float amount)
+Sets the reputation to a value.
+SpaceObject:getReputationPoints()
+Return the current amount of reputation points.
+SpaceObject:takeReputationPoints(float amount)
+Take a certain amount of reputation points, returns true when there are enough points to take. Returns false when there are not enough points and does not lower the points.
+SpaceObject:addReputationPoints(float amount)
+Add a certain amount of reputation points.
+SpaceObject:getSectorName()
+Get the name of the sector this object is in (A4 for example)
+SpaceObject:openCommsTo(P<PlayerSpaceship> target)
+Hail a player ship from this object. The ship will get a notification and can accept or deny the hail. Warning/ToFix: If the player refuses the hail, no feedback is given to the script in any way. Return true when the hail is enabled with succes. Returns false when the target player cannot be hailed right now (because it's already communicating with something else)
+SpaceObject:sendCommsMessage(P<PlayerSpaceship> target, string message)
+Hail a player ship from this object. The ship will get a notification and can accept or deny the hail. Warning/ToFix: If the player refuses the hail, no feedback is given to the script in any way. Return true when the hail is enabled with succes. Returns false when the target player cannot be hailed right now (because it's already communicating with something else) This function will display the message given as parameter when the hail is answered.
+SpaceObject:takeDamage(float damage_amount, DamageInfo info)
+Let this object take damage, the DamageInfo parameter can be empty, or a string which indicates if it's energy, kinetic or emp damage.
+SpaceObject:setDescription(string description)
+Set the description of this object. The description is visible on the Science station.
+SpaceObject:setDescriptionForScanState(EScannedState state, string description)
+SpaceObject:getDescription(getScannedStateFor(obj)
+SpaceObject:setDescriptions(string unscanned_description, string scanned_description)
+Sets the description of this object in scanned and unscanned states. First parameter is the description in unscanned state, while the 2nd parameter is in scanned state.
+SpaceObject:setRadarSignatureInfo(float grav, float elec, float bio)
+Set the radar signature of this object. Objects' signatures create noise on the Science station's raw radar signal ring.
+SpaceObject:getRadarSignatureGravity()
+SpaceObject:getRadarSignatureElectrical()
+SpaceObject:getRadarSignatureBiological()
+SpaceObject:scanningComplexity(P<SpaceObject> target)
+Get the scanning complexity of this object (amount of bars in the minigame)
+SpaceObject:scanningChannelDepth(P<SpaceObject> target)
+Get the scanning depth of this object (number of minigames to complete)
+SpaceObject:setScanningParameters(int complexity, int depth)
+Set the scanning complexity and depth for this object.
+SpaceObject:isScanned()
+[DEPRICATED] Check if this object is scanned already.
+SpaceObject:isScannedBy(P<SpaceObject> obj)
+Check if this object is scanned by the faction of another object
+SpaceObject:isScannedByFaction(string faction)
+Check if this object is scanned by another faction
+SpaceObject:setScanned(bool scanned)
+Set if this object is scanned or not by every faction.
+SpaceObject:setScannedByFaction(string faction_name, bool scanned)
+Set if this object is scanned or not by a particular faction.
+SpaceObject:isValid()
+Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.
+SpaceObject:typeName()
+Returns the class name of this object.
+SpaceObject:destroy()
+Removes this object from the game.
