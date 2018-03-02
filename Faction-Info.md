@@ -1,1 +1,3 @@
+[\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
+
 <div></div><dl><dt>FactionInfo:setName(string name)</dt><dd></dd><dt>FactionInfo:setGMColor(int r, int g, int b)</dt><dd></dd><dt>FactionInfo:setDescription(string description)</dt><dd></dd><dt>FactionInfo:setEnemy(P&lt;FactionInfo> other)</dt><dd></dd><dt>FactionInfo:setFriendly(P&lt;FactionInfo> other)</dt><dd></dd><dt>FactionInfo:isValid()</dt><dd>Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.</dd><dt>FactionInfo:typeName()</dt><dd>Returns the class name of this object.</dd><dt>FactionInfo:destroy()</dt><dd>Removes this object from the game.</dd></dl></div>
