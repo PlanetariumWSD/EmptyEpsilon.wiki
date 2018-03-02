@@ -8,15 +8,15 @@ The goal is to create sub pages to describe each entry in detail with sample cod
   <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ModelData">ModelData</a> §
   <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Function">Script</a>
   <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ScienceDatabase">ScienceDatabase</a> §
-  <li><a href="#class_SpaceObject">SpaceObject</a>
+  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/SpaceObject">SpaceObject</a>
     <ul>
-      <li><a href="#class_BlackHole">BlackHole</a>
-      <li><a href="#class_ExplosionEffect">ExplosionEffect</a>
-      <li><a href="#class_WarpJammer">WarpJammer</a>
-      <li><a href="#class_Nebula">Nebula</a>
-      <li><a href="#class_Planet">Planet</a>
-      <li><a href="#class_Mine">Mine</a>
-      <li><a href="#class_ShipTemplateBasedObject">ShipTemplateBasedObject</a> §
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Black-Hole">BlackHole</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ExplosionEffect">ExplosionEffect</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/WarpJammer">WarpJammer</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Nebula">Nebula</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Planet">Planet</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Mine">Mine</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ShipTemplate">ShipTemplateBasedObject</a> §
         <ul>
           <li><a href="#class_SpaceShip">SpaceShip</a>
             <ul>
