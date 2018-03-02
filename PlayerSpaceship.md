@@ -1,6 +1,13 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## PlayerSpaceship
 
+PlayerSpaceship:getWaypoint(int index) <br>
+PlayerSpaceship:getWaypointCount() <br>
+PlayerSpaceship:getAlertLevel() <br>
+PlayerSpaceship:setShieldsActive(bool active) <br>
+PlayerSpaceship:addToShipLog(string message, sf::Color color) <br>
+
+
 <div></div>Subclass of: <a href="#class_SpaceShip">SpaceShip</a><dl><dt>PlayerSpaceship:getWaypoint(int index)</dt><dd></dd><dt>PlayerSpaceship:getWaypointCount()</dt><dd></dd><dt>PlayerSpaceship:getAlertLevel()</dt><dd></dd><dt>PlayerSpaceship:setShieldsActive(bool active)</dt><dd></dd><dt>PlayerSpaceship:addToShipLog(string message, sf::Color color)</dt><dd></dd><dt>PlayerSpaceship:transferPlayersToShip(P&lt;PlayerSpaceship> other_ship)</dt><dd></dd><dt>PlayerSpaceship:transferPlayersAtPositionToShip(ECrewPosition position, P&lt;PlayerSpaceship> other_ship)</dt><dd></dd><dt>PlayerSpaceship:hasPlayerAtPosition(ECrewPosition position)</dt><dd></dd><dt>PlayerSpaceship:isCommsInactive()</dt><dd></dd><dt>PlayerSpaceship:isCommsOpening()</dt><dd></dd><dt>PlayerSpaceship:isCommsBeingHailed()</dt><dd></dd><dt>PlayerSpaceship:isCommsBeingHailedByGM()</dt><dd></dd><dt>PlayerSpaceship:isCommsFailed()</dt><dd></dd><dt>PlayerSpaceship:isCommsBroken()</dt><dd></dd><dt>PlayerSpaceship:isCommsClosed()</dt><dd></dd><dt>PlayerSpaceship:isCommsChatOpen()</dt><dd></dd><dt>PlayerSpaceship:isCommsChatOpenToGM()</dt><dd></dd><dt>PlayerSpaceship:isCommsChatOpenToPlayer()</dt><dd></dd><dt>PlayerSpaceship:isCommsScriptOpen()</dt><dd></dd><dt>PlayerSpaceship:setEnergyLevel(float amount)</dt><dd></dd><dt>PlayerSpaceship:setEnergyLevelMax(float amount)</dt><dd></dd><dt>PlayerSpaceship:getEnergyLevel()</dt><dd></dd><dt>PlayerSpaceship:getEnergyLevelMax()</dt><dd></dd><dt>PlayerSpaceship:setScanProbeCount(int amount)</dt><dd></dd><dt>PlayerSpaceship:getScanProbeCount()</dt><dd></dd><dt>PlayerSpaceship:setMaxScanProbeCount(int amount)</dt><dd></dd><dt>PlayerSpaceship:getMaxScanProbeCount()</dt><dd></dd>
 
 <dt>PlayerSpaceship:addCustomButton(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)</dt><dd></dd><dt>PlayerSpaceship:addCustomInfo(ECrewPosition position, string name, string caption)</dt><dd></dd>
