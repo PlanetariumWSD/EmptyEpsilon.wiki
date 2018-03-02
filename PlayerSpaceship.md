@@ -1,22 +1,74 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## PlayerSpaceship
-
-[PlayerSpaceship:getWaypoint(int index)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/PlayerSpaceship:addCustomButton())
-<br>
-Description here <br>
-
-**PlayerSpaceship:getWaypoint(int index)** <br>
-
-Description here <br>
-
-PlayerSpaceship:getWaypointCount() <br>
-PlayerSpaceship:getAlertLevel() <br>
-PlayerSpaceship:setShieldsActive(bool active) <br>
-PlayerSpaceship:addToShipLog(string message, sf::Color color) <br>
-
-
-<div></div>Subclass of: <a href="#class_SpaceShip">SpaceShip</a><dl><dt>PlayerSpaceship:getWaypoint(int index)</dt><dd></dd><dt>PlayerSpaceship:getWaypointCount()</dt><dd></dd><dt>PlayerSpaceship:getAlertLevel()</dt><dd></dd><dt>PlayerSpaceship:setShieldsActive(bool active)</dt><dd></dd><dt>PlayerSpaceship:addToShipLog(string message, sf::Color color)</dt><dd></dd><dt>PlayerSpaceship:transferPlayersToShip(P&lt;PlayerSpaceship> other_ship)</dt><dd></dd><dt>PlayerSpaceship:transferPlayersAtPositionToShip(ECrewPosition position, P&lt;PlayerSpaceship> other_ship)</dt><dd></dd><dt>PlayerSpaceship:hasPlayerAtPosition(ECrewPosition position)</dt><dd></dd><dt>PlayerSpaceship:isCommsInactive()</dt><dd></dd><dt>PlayerSpaceship:isCommsOpening()</dt><dd></dd><dt>PlayerSpaceship:isCommsBeingHailed()</dt><dd></dd><dt>PlayerSpaceship:isCommsBeingHailedByGM()</dt><dd></dd><dt>PlayerSpaceship:isCommsFailed()</dt><dd></dd><dt>PlayerSpaceship:isCommsBroken()</dt><dd></dd><dt>PlayerSpaceship:isCommsClosed()</dt><dd></dd><dt>PlayerSpaceship:isCommsChatOpen()</dt><dd></dd><dt>PlayerSpaceship:isCommsChatOpenToGM()</dt><dd></dd><dt>PlayerSpaceship:isCommsChatOpenToPlayer()</dt><dd></dd><dt>PlayerSpaceship:isCommsScriptOpen()</dt><dd></dd><dt>PlayerSpaceship:setEnergyLevel(float amount)</dt><dd></dd><dt>PlayerSpaceship:setEnergyLevelMax(float amount)</dt><dd></dd><dt>PlayerSpaceship:getEnergyLevel()</dt><dd></dd><dt>PlayerSpaceship:getEnergyLevelMax()</dt><dd></dd><dt>PlayerSpaceship:setScanProbeCount(int amount)</dt><dd></dd><dt>PlayerSpaceship:getScanProbeCount()</dt><dd></dd><dt>PlayerSpaceship:setMaxScanProbeCount(int amount)</dt><dd></dd><dt>PlayerSpaceship:getMaxScanProbeCount()</dt><dd></dd>
-
-<dt>PlayerSpaceship:addCustomButton(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)</dt><dd></dd><dt>PlayerSpaceship:addCustomInfo(ECrewPosition position, string name, string caption)</dt><dd></dd>
-[More Info](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/PlayerSpaceship:addCustomButton())
-<dt>PlayerSpaceship:addCustomMessage(ECrewPosition position, string name, string caption)</dt><dd></dd><dt>PlayerSpaceship:addCustomMessageWithCallback(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)</dt><dd></dd><dt>PlayerSpaceship:removeCustom(string name)</dt><dd></dd><dt>PlayerSpaceship:commandTargetRotation(float target)</dt><dd></dd><dt>PlayerSpaceship:commandImpulse(float target)</dt><dd></dd><dt>PlayerSpaceship:commandWarp(int8_t target)</dt><dd></dd><dt>PlayerSpaceship:commandJump(float distance)</dt><dd></dd><dt>PlayerSpaceship:commandSetTarget(P&lt;SpaceObject> target)</dt><dd></dd><dt>PlayerSpaceship:commandLoadTube(int8_t tubeNumber, EMissileWeapons missileType)</dt><dd></dd><dt>PlayerSpaceship:commandUnloadTube(int8_t tubeNumber)</dt><dd></dd><dt>PlayerSpaceship:commandFireTube(int8_t tubeNumber, float missile_target_angle)</dt><dd></dd><dt>PlayerSpaceship:commandSetShields(bool enabled)</dt><dd></dd><dt>PlayerSpaceship:commandMainScreenSetting(EMainScreenSetting mainScreen)</dt><dd></dd><dt>PlayerSpaceship:commandMainScreenOverlay(EMainScreenOverlay mainScreen)</dt><dd></dd><dt>PlayerSpaceship:commandScan(P&lt;SpaceObject> object)</dt><dd></dd><dt>PlayerSpaceship:commandSetSystemPowerRequest(ESystem system, float power_level)</dt><dd></dd><dt>PlayerSpaceship:commandSetSystemCoolantRequest(ESystem system, float coolant_level)</dt><dd></dd><dt>PlayerSpaceship:commandDock(P&lt;SpaceObject> station)</dt><dd></dd><dt>PlayerSpaceship:commandUndock()</dt><dd></dd><dt>PlayerSpaceship:commandAbortDock()</dt><dd></dd><dt>PlayerSpaceship:commandOpenTextComm(P&lt;SpaceObject> obj)</dt><dd></dd><dt>PlayerSpaceship:commandCloseTextComm()</dt><dd></dd><dt>PlayerSpaceship:commandAnswerCommHail(bool awnser)</dt><dd></dd><dt>PlayerSpaceship:commandSendComm(uint8_t index)</dt><dd></dd><dt>PlayerSpaceship:commandSendCommPlayer(string message)</dt><dd></dd><dt>PlayerSpaceship:commandSetAutoRepair(bool enabled)</dt><dd></dd><dt>PlayerSpaceship:commandSetBeamFrequency(int32_t frequency)</dt><dd></dd><dt>PlayerSpaceship:commandSetBeamSystemTarget(ESystem system)</dt><dd></dd><dt>PlayerSpaceship:commandSetShieldFrequency(int32_t frequency)</dt><dd></dd><dt>PlayerSpaceship:commandAddWaypoint(sf::Vector2f position)</dt><dd></dd><dt>PlayerSpaceship:commandRemoveWaypoint(int32_t index)</dt><dd></dd><dt>PlayerSpaceship:commandMoveWaypoint(int32_t index, sf::Vector2f position)</dt><dd></dd><dt>PlayerSpaceship:commandActivateSelfDestruct()</dt><dd></dd><dt>PlayerSpaceship:commandCancelSelfDestruct()</dt><dd></dd><dt>PlayerSpaceship:commandConfirmDestructCode(int8_t index, uint32_t code)</dt><dd></dd><dt>PlayerSpaceship:commandCombatManeuverBoost(float amount)</dt><dd></dd><dt>PlayerSpaceship:commandSetScienceLink(int32_t id)</dt><dd></dd><dt>PlayerSpaceship:commandSetAlertLevel(EAlertLevel level)</dt><dd></dd><dt>PlayerSpaceship:getRepairCrewCount()</dt><dd></dd><dt>PlayerSpaceship:setRepairCrewCount(int amount)</dt><dd></dd><dt>PlayerSpaceship:setAutoCoolant(bool active)</dt><dd></dd><dt>PlayerSpaceship:setControlCode(string code)</dt><dd></dd></dl></div>
+Subclass of: SpaceShip
+PlayerSpaceship:getWaypoint(int index)
+PlayerSpaceship:getWaypointCount()
+PlayerSpaceship:getAlertLevel()
+PlayerSpaceship:setShieldsActive(bool active)
+PlayerSpaceship:addToShipLog(string message, sf::Color color)
+PlayerSpaceship:transferPlayersToShip(P<PlayerSpaceship> other_ship)
+PlayerSpaceship:transferPlayersAtPositionToShip(ECrewPosition position, P<PlayerSpaceship> other_ship)
+PlayerSpaceship:hasPlayerAtPosition(ECrewPosition position)
+PlayerSpaceship:isCommsInactive()
+PlayerSpaceship:isCommsOpening()
+PlayerSpaceship:isCommsBeingHailed()
+PlayerSpaceship:isCommsBeingHailedByGM()
+PlayerSpaceship:isCommsFailed()
+PlayerSpaceship:isCommsBroken()
+PlayerSpaceship:isCommsClosed()
+PlayerSpaceship:isCommsChatOpen()
+PlayerSpaceship:isCommsChatOpenToGM()
+PlayerSpaceship:isCommsChatOpenToPlayer()
+PlayerSpaceship:isCommsScriptOpen()
+PlayerSpaceship:setEnergyLevel(float amount)
+PlayerSpaceship:setEnergyLevelMax(float amount)
+PlayerSpaceship:getEnergyLevel()
+PlayerSpaceship:getEnergyLevelMax()
+PlayerSpaceship:setScanProbeCount(int amount)
+PlayerSpaceship:getScanProbeCount()
+PlayerSpaceship:setMaxScanProbeCount(int amount)
+PlayerSpaceship:getMaxScanProbeCount()
+PlayerSpaceship:addCustomButton(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)
+PlayerSpaceship:addCustomInfo(ECrewPosition position, string name, string caption)
+PlayerSpaceship:addCustomMessage(ECrewPosition position, string name, string caption)
+PlayerSpaceship:addCustomMessageWithCallback(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)
+PlayerSpaceship:removeCustom(string name)
+PlayerSpaceship:commandTargetRotation(float target)
+PlayerSpaceship:commandImpulse(float target)
+PlayerSpaceship:commandWarp(int8_t target)
+PlayerSpaceship:commandJump(float distance)
+PlayerSpaceship:commandSetTarget(P<SpaceObject> target)
+PlayerSpaceship:commandLoadTube(int8_t tubeNumber, EMissileWeapons missileType)
+PlayerSpaceship:commandUnloadTube(int8_t tubeNumber)
+PlayerSpaceship:commandFireTube(int8_t tubeNumber, float missile_target_angle)
+PlayerSpaceship:commandSetShields(bool enabled)
+PlayerSpaceship:commandMainScreenSetting(EMainScreenSetting mainScreen)
+PlayerSpaceship:commandMainScreenOverlay(EMainScreenOverlay mainScreen)
+PlayerSpaceship:commandScan(P<SpaceObject> object)
+PlayerSpaceship:commandSetSystemPowerRequest(ESystem system, float power_level)
+PlayerSpaceship:commandSetSystemCoolantRequest(ESystem system, float coolant_level)
+PlayerSpaceship:commandDock(P<SpaceObject> station)
+PlayerSpaceship:commandUndock()
+PlayerSpaceship:commandAbortDock()
+PlayerSpaceship:commandOpenTextComm(P<SpaceObject> obj)
+PlayerSpaceship:commandCloseTextComm()
+PlayerSpaceship:commandAnswerCommHail(bool awnser)
+PlayerSpaceship:commandSendComm(uint8_t index)
+PlayerSpaceship:commandSendCommPlayer(string message)
+PlayerSpaceship:commandSetAutoRepair(bool enabled)
+PlayerSpaceship:commandSetBeamFrequency(int32_t frequency)
+PlayerSpaceship:commandSetBeamSystemTarget(ESystem system)
+PlayerSpaceship:commandSetShieldFrequency(int32_t frequency)
+PlayerSpaceship:commandAddWaypoint(sf::Vector2f position)
+PlayerSpaceship:commandRemoveWaypoint(int32_t index)
+PlayerSpaceship:commandMoveWaypoint(int32_t index, sf::Vector2f position)
+PlayerSpaceship:commandActivateSelfDestruct()
+PlayerSpaceship:commandCancelSelfDestruct()
+PlayerSpaceship:commandConfirmDestructCode(int8_t index, uint32_t code)
+PlayerSpaceship:commandCombatManeuverBoost(float amount)
+PlayerSpaceship:commandSetScienceLink(int32_t id)
+PlayerSpaceship:commandSetAlertLevel(EAlertLevel level)
+PlayerSpaceship:getRepairCrewCount()
+PlayerSpaceship:setRepairCrewCount(int amount)
+PlayerSpaceship:setAutoCoolant(bool active)
+PlayerSpaceship:setControlCode(string code)
