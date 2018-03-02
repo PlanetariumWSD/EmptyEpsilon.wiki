@@ -1,1 +1,3 @@
+[\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
+## ScienceDatabase
 <div></div><dl><dt>ScienceDatabase:setName(string name)</dt><dd></dd><dt>ScienceDatabase:addEntry(string name)</dt><dd></dd><dt>ScienceDatabase:addKeyValue(string key, string value)</dt><dd></dd><dt>ScienceDatabase:setLongDescription(string text)</dt><dd></dd><dt>ScienceDatabase:isValid()</dt><dd>Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.</dd><dt>ScienceDatabase:typeName()</dt><dd>Returns the class name of this object.</dd><dt>ScienceDatabase:destroy()</dt><dd>Removes this object from the game.</dd></dl></div>
