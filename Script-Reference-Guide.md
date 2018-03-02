@@ -17,7 +17,7 @@ The goal is to create sub pages to describe each entry in detail with sample cod
       <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Nebula">Nebula</a>
       <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Planet">Planet</a>
       <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Mine">Mine</a>
-      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ShipTemplate">ShipTemplateBasedObject</a> §
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ShipTemplateBasedObject">ShipTemplateBasedObject</a> §
         <ul>
           <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/SpaceShip">SpaceShip</a>
             <ul>
