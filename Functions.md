@@ -1,6 +1,9 @@
+[\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
+## Functions
 
-addGMFunction
-addGMFunction(name, function) Add a function that can be called from the GM console. This can be used to create helper scripts for the GM. Or to give the GM console certain control over the scenario.
+**addGMFunction** <br>
+addGMFunction(name, function) <br>
+Add a function that can be called from the GM console. This can be used to create helper scripts for the GM. Or to give the GM console certain control over the scenario.
 removeGMFunction
 removeGMFunction(name) Remove a function from the GM console
 clearGMFunctions
