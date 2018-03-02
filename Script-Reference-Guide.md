@@ -18,21 +18,21 @@ The goal is to create sub pages to describe each entry in detail with sample cod
       <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Mine">Mine</a>
       <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ShipTemplate">ShipTemplateBasedObject</a> §
         <ul>
-          <li><a href="#class_SpaceShip">SpaceShip</a>
+          <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/SpaceShip">SpaceShip</a>
             <ul>
-              <li><a href="#class_PlayerSpaceship">PlayerSpaceship</a>
-              <li><a href="#class_CpuShip">CpuShip</a>
+              <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/PlayerSpaceship">PlayerSpaceship</a>
+              <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/CpuShip">CpuShip</a>
             </ul>
-          <li><a href="#class_SpaceStation">SpaceStation</a>
+          <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/SpaceStation">SpaceStation</a>
         </ul>
-      <li><a href="#class_Artifact">Artifact</a>
-      <li><a href="#class_WormHole">WormHole</a>
-      <li><a href="#class_ElectricExplosionEffect">ElectricExplosionEffect</a>
-      <li><a href="#class_ScanProbe">ScanProbe</a>
-      <li><a href="#class_Asteroid">Asteroid</a>
-      <li><a href="#class_VisualAsteroid">VisualAsteroid</a>
-      <li><a href="#class_SupplyDrop">SupplyDrop</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Artifact">Artifact</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/WormHole">WormHole</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ElectricExplosionEffect">ElectricExplosionEffect</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ScanProbe">ScanProbe</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Asteroid-&-Visual-Asteroid">Asteroid</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Asteroid-&-Visual-Asteroid">VisualAsteroid</a>
+      <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/SupplyDrop">SupplyDrop</a>
     </ul>
-  <li><a href="#class_TutorialGame">TutorialGame</a> §
-  <li><a href="#class_ShipTemplate">ShipTemplate</a> §
+  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/TutorialGame">TutorialGame</a> §
+  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ShipTemplate">ShipTemplate</a> §
 </ul></div>
