@@ -4,7 +4,7 @@ The goal is to create sub pages to describe each entry in detail with sample cod
 **§**= Reference for modding game, not used in mission scripting.
 <div class="ui-widget ui-widget-content ui-corner-all"><h2>Objects</h2>
 <ul>
-  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Faction-Info">FactionInfo</a> §
+  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/FactionInfo">FactionInfo</a> §
   <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ModelData">ModelData</a> §
   <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Function">Script</a>
   <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ScienceDatabase">ScienceDatabase</a> §
