@@ -5,9 +5,9 @@ The goal is to create sub pages to describe each entry in detail with sample cod
 <div class="ui-widget ui-widget-content ui-corner-all"><h2>Objects</h2>
 <ul>
   <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Faction-Info">FactionInfo</a> §
-  <li><a href="#class_ModelData">ModelData</a> §
-  <li><a href="#class_Script">Script</a>
-  <li><a href="#class_ScienceDatabase">ScienceDatabase</a> §
+  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ModelData">ModelData</a> §
+  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Function">Script</a>
+  <li><a href="https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/ScienceDatabase">ScienceDatabase</a> §
   <li><a href="#class_SpaceObject">SpaceObject</a>
     <ul>
       <li><a href="#class_BlackHole">BlackHole</a>
