@@ -1,0 +1,1 @@
+<div> ExplosionEffect is a visible explosion, like from nukes, missiles, ship destruction, etc Example: ExplosionEffect():setPosition(500,5000):setSize(20)</div>Subclass of: <a href="#class_SpaceObject">SpaceObject</a><dl><dt>ExplosionEffect:setSize(float size)</dt><dd></dd></dl></div>
