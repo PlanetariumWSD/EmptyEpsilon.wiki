@@ -1,4 +1,4 @@
-**:addCustomButton(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)**
+**PlayerSpaceship:addCustomButton(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)**
 
 **DESCRIPTION:** <br>
 Add a custom crew console button that runs a function.
