@@ -18,12 +18,15 @@ Description here:Get the heading of this object, in the range of 0 to 360. The h
 Description here:<br><br>
 **SpaceObject:getVelocity()**<br>
 Description here:Gets the velocity of the object, in 2D space, in meters/second<br><br>
-**SpaceObject:getAngularVelocity()**
-Gets the rotational velocity of the object, in degree/second
-**SpaceObject:setFaction(string faction_name)**
-Sets the faction to which this object belongs. Requires a string as input.
-**SpaceObject:getFaction()**
-Gets the faction name to which this object belongs.
+
+**SpaceObject:getAngularVelocity()**<br>
+Description here: Gets the rotational velocity of the object, in degree/second<br><br>
+
+**SpaceObject:setFaction(string faction_name)**<br>
+Description here: Sets the faction to which this object belongs. Requires a string as input. <br><br>
+
+**SpaceObject:getFaction()**<br>
+Gets the faction name to which this object belongs.<br><>
 **SpaceObject:setFactionId(unsigned int faction_id)**
 Sets the faction to which this object belongs. Requires a index in the faction list.
 **SpaceObject:getFactionId()**
