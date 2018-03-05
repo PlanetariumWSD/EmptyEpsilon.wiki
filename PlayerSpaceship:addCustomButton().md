@@ -1,3 +1,5 @@
+[\PlayerSpaceship](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/PlayerSpaceship)
+##
 **PlayerSpaceship:addCustomButton(ECrewPosition position, string name, string caption, ScriptSimpleCallback callback)**
 
 **DESCRIPTION:** <br>
