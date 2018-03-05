@@ -1,16 +1,30 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## ShipTemplate
 
-ShipTemplates are created when EmptyEpsilon is started. And used to fill the ship starting statistics, and other information.
-ShipTemplate:setName(string name)
-ShipTemplate:setClass(string class_name, string sub_class_name)
-Set the class name, and subclass name for the ship. Used to divide ships into different classes.
-ShipTemplate:setDescription(string description)
-Set the description shown for this ship in the science database.
-ShipTemplate:setType(TemplateType type)
-Sets the type of template. Defaults to normal ships, so then it does not need to be set. Example: template:setType("ship"), template:setType("playership"), template:setType("station")
-ShipTemplate:setDefaultAI(string default_ai_name)
-Set the default AI behaviour. EE has 3 types of AI coded into the game right now: "default", "fighter", "missilevolley"
+ShipTemplates are created when EmptyEpsilon is started. And used to fill the ship starting statistics, and other information.<br><br><br>
+
+
+
+**ShipTemplate:setName(string name)**<br>
+Description here:<br><br>
+
+
+**ShipTemplate:setClass(string class_name, string sub_class_name)**<br>
+Set the class name, and subclass name for the ship. Used to divide ships into different classes.<br><br>
+
+
+**ShipTemplate:setDescription(string description)**<br>
+Set the description shown for this ship in the science database.<br><br>
+
+
+**ShipTemplate:setType(TemplateType type)**<br>
+Sets the type of template. Defaults to normal ships, so then it does not need to be set. Example: template:setType("ship"), template:setType("playership"), template:setType("station")<br><br>
+
+
+**ShipTemplate:setDefaultAI(string default_ai_name)**<br>
+Set the default AI behaviour. EE has 3 types of AI coded into the game right now: "default", "fighter", "missilevolley"<br><br>
+
+
 ShipTemplate:setModel(string model_name)
 Set the 3D model to be used for this template. The model referers to data set in the model_data.lua file.
 ShipTemplate:setDockClasses(std::vector<string> classes)
