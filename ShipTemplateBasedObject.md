@@ -64,27 +64,58 @@ Set the current amount of shields.<br><br>
 Set the maximum shield level. Note that this does low the current shield level when the max becomes lower, but it does not increase the shield level. A seperate call to setShield is needed for that.<br><br>
 
 
-ShipTemplateBasedObject:setRadarTrace(string trace)
-Set the icon to be used for this station on the radar. For example, station:setRadarTrace("RadarArrow.png") will show an arrow instead of a dot for this station.
-ShipTemplateBasedObject:getShieldsActive()
-Are the shields online or not. Currently always returns true except for player ships, as only players can turn off shields.
-ShipTemplateBasedObject:getSharesEnergyWithDocked()
-ShipTemplateBasedObject:setSharesEnergyWithDocked(bool enabled)
-ShipTemplateBasedObject:getRepairDocked()
-ShipTemplateBasedObject:setRepairDocked(bool enabled)
-ShipTemplateBasedObject:getFrontShield()
-[Depricated]
-ShipTemplateBasedObject:getFrontShieldMax()
-[Depricated]
-ShipTemplateBasedObject:setFrontShield(float amount)
-[Depricated]
-ShipTemplateBasedObject:setFrontShieldMax(float amount)
-[Depricated]
-ShipTemplateBasedObject:getRearShield()
-[Depricated]
-ShipTemplateBasedObject:getRearShieldMax()
-[Depricated]
-ShipTemplateBasedObject:setRearShield(float amount)
-[Depricated]
-ShipTemplateBasedObject:setRearShieldMax(float amount)
-[Depricated]
+**ShipTemplateBasedObject:setRadarTrace(string trace)**<br>
+Set the icon to be used for this station on the radar. For example, station:setRadarTrace("RadarArrow.png") will show an arrow instead of a dot for this station.<br><br>
+
+
+**ShipTemplateBasedObject:getShieldsActive()**<br>
+Are the shields online or not. Currently always returns true except for player ships, as only players can turn off shields.<br><br>
+
+
+**ShipTemplateBasedObject:getSharesEnergyWithDocked()**<br>
+Description Here: <br><br>
+
+
+**ShipTemplateBasedObject:setSharesEnergyWithDocked(bool enabled)**<br>
+Description Here: <br><br>
+
+
+**ShipTemplateBasedObject:getRepairDocked()**<br>
+Description Here: <br><br>
+
+
+**ShipTemplateBasedObject:setRepairDocked(bool enabled)**<br>
+Description Here: <br><br>
+
+
+**ShipTemplateBasedObject:getFrontShield()**<br>
+[Depricated]<br><br>
+
+
+**ShipTemplateBasedObject:getFrontShieldMax()**<br>
+[Depricated]<br><br>
+
+
+**ShipTemplateBasedObject:setFrontShield(float amount)**<br>
+[Depricated]<br><br>
+
+
+**ShipTemplateBasedObject:setFrontShieldMax(float amount)**<br>
+[Depricated]<br><br>
+
+
+**ShipTemplateBasedObject:getRearShield()**<br>
+[Depricated]<br><br>
+
+
+**ShipTemplateBasedObject:getRearShieldMax()**<br>
+[Depricated]<br><br>
+
+
+**ShipTemplateBasedObject:setRearShield(float amount)**<br>
+[Depricated]<br><br>
+
+
+**ShipTemplateBasedObject:setRearShieldMax(float amount)**<br>
+[Depricated]<br><br>
+
