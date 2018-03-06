@@ -133,30 +133,62 @@ Description Here: <br><br>
 Sets the description of this object in scanned and unscanned states. First parameter is the description in unscanned state, while the 2nd parameter is in scanned state.<br><br>
 
 
-**SpaceObject:setRadarSignatureInfo(float grav, float elec, float bio)**
-Set the radar signature of this object. Objects' signatures create noise on the Science station's raw radar signal ring.
-**SpaceObject:getRadarSignatureGravity()**
-**SpaceObject:getRadarSignatureElectrical()**
-**SpaceObject:getRadarSignatureBiological()**
-**SpaceObject:scanningComplexity(P<SpaceObject> target)**
-Get the scanning complexity of this object (amount of bars in the minigame)
-**SpaceObject:scanningChannelDepth(P<SpaceObject> target)**
-Get the scanning depth of this object (number of minigames to complete)
-**SpaceObject:setScanningParameters(int complexity, int depth)**
-Set the scanning complexity and depth for this object.
-**SpaceObject:isScanned()**
-[DEPRICATED] Check if this object is scanned already.
-**SpaceObject:isScannedBy(P<SpaceObject> obj)**
-Check if this object is scanned by the faction of another object
-**SpaceObject:isScannedByFaction(string faction)**
-Check if this object is scanned by another faction
-**SpaceObject:setScanned(bool scanned)**
-Set if this object is scanned or not by every faction.
-**SpaceObject:setScannedByFaction(string faction_name, bool scanned)**
-Set if this object is scanned or not by a particular faction.
-**SpaceObject:isValid()**
-Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.
-**SpaceObject:typeName()**
-Returns the class name of this object.
-**SpaceObject:destroy()**
-Removes this object from the game.
+**SpaceObject:setRadarSignatureInfo(float grav, float elec, float bio)**<br>
+Set the radar signature of this object. Objects' signatures create noise on the Science station's raw radar signal ring.<br><br>
+
+
+**SpaceObject:getRadarSignatureGravity()**<br>
+Description Here: <br><br>
+
+
+**SpaceObject:getRadarSignatureElectrical()**<br>
+Description Here: <br><br>
+
+
+**SpaceObject:getRadarSignatureBiological()**<br>
+Description Here: <br><br>
+
+
+**SpaceObject:scanningComplexity(P<SpaceObject> target)**<br>
+Get the scanning complexity of this object (amount of bars in the minigame)<br><br>
+
+
+**SpaceObject:scanningChannelDepth(P<SpaceObject> target)**<br>
+Get the scanning depth of this object (number of minigames to complete)<br><br>
+
+
+**SpaceObject:setScanningParameters(int complexity, int depth)**<br>
+Set the scanning complexity and depth for this object.<br><br>
+
+
+**SpaceObject:isScanned()**<br>
+[DEPRICATED] Check if this object is scanned already.<br><br>
+
+
+**SpaceObject:isScannedBy(P<SpaceObject> obj)**<br>
+Check if this object is scanned by the faction of another object<br><br>
+
+
+**SpaceObject:isScannedByFaction(string faction)**<br>
+Check if this object is scanned by another faction<br><br>
+
+
+**SpaceObject:setScanned(bool scanned)**<br>
+Set if this object is scanned or not by every faction.<br><br>
+
+
+**SpaceObject:setScannedByFaction(string faction_name, bool scanned)**<br>
+Set if this object is scanned or not by a particular faction.<br><br>
+
+
+**SpaceObject:isValid()**<br>
+Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.<br><br>
+
+
+**SpaceObject:typeName()**<br>
+Returns the class name of this object.<br><br>
+
+
+**SpaceObject:destroy()**<br>
+Removes this object from the game.<br><br>
+
