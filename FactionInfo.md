@@ -2,7 +2,7 @@
 ## FactionInfo
 
 **FactionInfo:setName(string name)**<br>
-Description Here:<br><br>
+Description here:<br><br>
 
 **FactionInfo:setGMColor(int r, int g, int b)**<br>
 Description Here:<br><br>
