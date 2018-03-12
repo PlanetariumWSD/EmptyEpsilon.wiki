@@ -3,4 +3,4 @@
 **playSoundFile("FileName")**
 
 **Description:**
-Able to play a sound file(.wav, .ogg, Something else) out of the server
+Able to play a sound file(.wav, .ogg, .flak) out of the server
