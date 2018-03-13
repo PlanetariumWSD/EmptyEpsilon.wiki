@@ -7,22 +7,22 @@ The SpaceObject is the base for every object which can be seen in space. General
 
 
 **SpaceObject:setPosition(sf::Vector2f v)**<br>
-Description here:Set the position of this object in 2D space, in meters<br><br>
+Set the position of this object in 2D space, in meters<br><br>
 
 **SpaceObject:setRotation(float angle)**<br>
-Description here:Sets the absolute rotation of this object. In degrees.<br><br>
+Sets the absolute rotation of this object. In degrees.<br><br>
 
 
 **SpaceObject:getPosition()**<br>
-Description here:Gets the position of this object, returns x, y Example: local x, y = obj:getPosition()<br><br>
+Gets the position of this object, returns x, y Example: local x, y = obj:getPosition()<br><br>
 
 
 **SpaceObject:getRotation()**<br>
-Description here:Gets the rotation of this object. In degrees. 0 degrees is pointing to the right of the world. So this does not match the heading of a ship. The value returned here can also go below 0 degrees or higher then 360 degrees, there is no limiting on the rotation.<br><br>
+Gets the rotation of this object. In degrees. 0 degrees is pointing to the right of the world. So this does not match the heading of a ship. The value returned here can also go below 0 degrees or higher then 360 degrees, there is no limiting on the rotation.<br><br>
 
 
 **SpaceObject:getHeading()**<br>
-Description here:Get the heading of this object, in the range of 0 to 360. The heading is 90 degrees off from the rotation.<br><br>
+Get the heading of this object, in the range of 0 to 360. The heading is 90 degrees off from the rotation.<br><br>
 
 
 **SpaceObject:setHeading(float heading)**<br>
@@ -30,15 +30,15 @@ Description here:<br><br>
 
 
 **SpaceObject:getVelocity()**<br>
-Description here:Gets the velocity of the object, in 2D space, in meters/second<br><br>
+Gets the velocity of the object, in 2D space, in meters/second<br><br>
 
 
 **SpaceObject:getAngularVelocity()**<br>
-Description here: Gets the rotational velocity of the object, in degree/second<br><br>
+Gets the rotational velocity of the object, in degree/second<br><br>
 
 
 **SpaceObject:setFaction(string faction_name)**<br>
-Description here: Sets the faction to which this object belongs. Requires a string as input. <br><br>
+Sets the faction to which this object belongs. Requires a string as input. <br><br>
 
 
 **SpaceObject:getFaction()**<br>
