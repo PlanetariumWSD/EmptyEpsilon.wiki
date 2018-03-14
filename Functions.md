@@ -68,7 +68,7 @@ Shutdown the game. Calling this function will close the game. Mainly usefull for
 Return the long range radar range, normally 30.000, but can be configured per game.<br><br>
 
 
-**playSoundFile**<br>
+**[playSoundFile](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/playSoundFile())**<br>
 Play a sound file on the server. Will work with any file supported by SFML (.wav, .ogg, .flac) Note that the sound is only played on the server. Not on any of the clients.<br><br>
 
 
