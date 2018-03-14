@@ -9,4 +9,6 @@ Adds a button to the GM's console that runs a function.
 **Parameters:**<br>
 
 #1: name -> what words on the button will appear.<br>
-"string" -> 
+"string" -> The Name of the button.<br><br>
+
+#2
