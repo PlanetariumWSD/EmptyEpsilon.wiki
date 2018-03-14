@@ -22,6 +22,7 @@ note: all buttons must have unique names.
 function() <br>
 Your script here  <br>
 end)  <br>
+Note: this function block will only run once for every button press. i.e - the block will not run continuously by holding the button down.
 
 **EXAMPLE SCRIPT:** <br>
 
