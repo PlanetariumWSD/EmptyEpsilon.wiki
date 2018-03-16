@@ -93,7 +93,7 @@ Description Here: <br><br>
 Set the amount of starting hull<br><br>
 
 
-**ShipTemplate:setShields(std::vector<float> values)**
+**ShipTemplate:setShields(std::vector<float> values)**<br>
 Set the shield levels, amount of parameters defines the amount of shields. (Up to a maximum of 8 shields) Example: setShieldData(400) setShieldData(100, 80) setShieldData(100, 50, 50)<br><br>
 
 
@@ -105,7 +105,7 @@ Set the impulse speed, rotation speed and impulse acceleration for this ship.<br
 Sets the combat maneuver power of this ship.<br><br>
 
 
-**ShipTemplate:setWarpSpeed(float warp)**
+**ShipTemplate:setWarpSpeed(float warp)**<br>
 Set the warp speed for warp level 1 for this ship. Setting this will indicate that this ship has a warpdrive. (normal value is 1000)<br><br>
 
 
