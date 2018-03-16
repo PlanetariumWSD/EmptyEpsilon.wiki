@@ -13,10 +13,10 @@ Description here:<br><br>
 Description here:<br><br>
 
 **ScienceDatabase:isValid()**<br>
-Description here:Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.<br><br>
+Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.<br><br>
 
 **ScienceDatabase:typeName()**<br>
-Description here:Returns the class name of this object.<br><br>
+Returns the class name of this object.<br><br>
 
 **ScienceDatabase:destroy()**<br>
-Description here:Removes this object from the game.<br><br>
+Removes this object from the game.<br><br>
