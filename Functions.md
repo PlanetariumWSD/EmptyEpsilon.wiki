@@ -5,7 +5,7 @@
 Add a function that can be called from the GM console. This can be used to create helper scripts for the GM. Or to give the GM console certain control over the scenario.<br><br>
 
 **removeGMFunction(name)**<br>
- Remove a function from the GM console<br><br>
+ Remove a function from the GM console.<br><br>
 
 
 **clearGMFunctions()**<br>
@@ -13,7 +13,7 @@ Add a function that can be called from the GM console. This can be used to creat
 
 
 **getGMSelection()**<br>
- Returns an list of objects that the GM currently has selected.<br><br>
+ Returns a list of objects that the GM currently has selected.<br><br>
 
 
 **setCommsMessage(message)**<br>
@@ -21,7 +21,7 @@ Add a function that can be called from the GM console. This can be used to creat
 
 
 **addCommsReply(message, function)**<br>
- Add an reply option for communications.<br><br>
+ Add a reply option for communications.<br><br>
 
 
 **require(filename)**<br>
@@ -29,7 +29,7 @@ Add a function that can be called from the GM console. This can be used to creat
 
 
 **victory(string)**<br>
- Called with a faction name as parameter, sets a certain faction as victor and ends the game.<br><br>
+ Called with a faction name as a parameter, sets a certain faction as victor and ends the game.<br><br>
 
 
 **globalMessage(string)**<br> 
