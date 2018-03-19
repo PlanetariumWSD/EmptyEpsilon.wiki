@@ -29,4 +29,9 @@ Removes a button from the GM's console.<br><br>
 
 **Parameters:**<br>
 #1: name -> The name of the button you want to remove. Has to be exactly like the name of the button.<br>
-"string"
+"string"<br><br>
+
+**Example Script:**<br>
+function init()<br>
+removeGMFunction("Spawn Enemy")<br>
+end
