@@ -34,4 +34,7 @@ Removes a button from the GM's console.<br><br>
 **Example Script:**<br>
 function init()<br>
 removeGMFunction("Spawn Enemy")<br>
-end
+end<br>
+
+
+
