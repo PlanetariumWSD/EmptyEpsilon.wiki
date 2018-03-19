@@ -11,6 +11,6 @@ This is a separate object. The object will prevent any ships from jumping in tha
 **Example Script:**<br>
 --Name: Function Tester
 
-`function init()`
-	`warjam= WarpJammer():setRange(1000):setPosition(1000,1000)`
-`end`
+`function init()`<br>
+	`warjam= WarpJammer():setRange(1000):setPosition(1000,1000)`<br>
+`end`<br>
