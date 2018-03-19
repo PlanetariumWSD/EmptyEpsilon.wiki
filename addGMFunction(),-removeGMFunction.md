@@ -19,4 +19,14 @@ function init()<br>
 addGMFunction("Spawn Enemy", function()<br>
         ship = CpuShip():setTemplate(Atlantis):setFaction(Kraylor)<br>
 end)<br>
-end
+end<br><br>
+
+
+**removeGMFunction(name)**<br>
+
+**Description:**<br>
+Removes a button from the GM's console.<br><br>
+
+**Parameters:**<br>
+#1: name -> The name of the button you want to remove. Has to be exactly like the name of the button".<br>
+"string"
