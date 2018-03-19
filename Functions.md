@@ -1,10 +1,10 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## Functions
 
-**[addGMFunction(name, function)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/addGMFunction())** <br>
+**[addGMFunction(name, function)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/addGMFunction(),-removeGMFunction)** <br>
 Add a function that can be called from the GM console. This can be used to create helper scripts for the GM. Or to give the GM console certain control over the scenario.<br><br>
 
-**removeGMFunction(name)**<br>
+**[removeGMFunction(name)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/addGMFunction(),-removeGMFunction)**<br>
  Remove a function from the GM console.<br><br>
 
 
