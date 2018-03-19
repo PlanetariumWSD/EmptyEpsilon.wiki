@@ -27,7 +27,7 @@ Order this ship to stand still, but still target and try to hit nearby enemies<b
 Order this ship to defend a specific location. It will attack enemies near this target.<br><br>
 
 
-**CpuShip:orderDefendTarget(P<SpaceObject> object)**<br>
+**[CpuShip:orderDefendTarget(P<SpaceObject> object)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/SpaceShip:orderDefendTarget())**<br>
 Order this ship to defend a specific object. It will attack enemies near this object.<br><br>
 
 
