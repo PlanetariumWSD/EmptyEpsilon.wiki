@@ -31,7 +31,7 @@ Order this ship to defend a specific location. It will attack enemies near this 
 Order this ship to defend a specific object. It will attack enemies near this object.<br><br>
 
 
-**CpuShip:orderFlyFormation(P<SpaceObject> object, sf::Vector2f offset)**<br>
+**[CpuShip:orderFlyFormation(P<SpaceObject> object, sf::Vector2f offset)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/_new)**<br>
 Order this ship to fly in formation with another ship. It will attack nearby enemies.<br><br>
 
 
