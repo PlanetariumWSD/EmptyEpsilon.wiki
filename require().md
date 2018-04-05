@@ -9,7 +9,7 @@ Allows you to use function from another script. Compare to accessing a library i
 #1) string -> .lua file that you are trying to access.<br>
 "string"<br>
 
-**Example Script**
+**Example Script**<br>
 require(utils.lua)
 
 function init()
