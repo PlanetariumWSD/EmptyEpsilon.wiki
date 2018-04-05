@@ -24,7 +24,7 @@ Add a function that can be called from the GM console. This can be used to creat
  Add a reply option for communications.<br><br>
 
 
-**require(filename)**<br>
+**[require(string)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/require())**<br>
  Run the script with the given filename in the same context as the current running script.<br><br>
 
 
