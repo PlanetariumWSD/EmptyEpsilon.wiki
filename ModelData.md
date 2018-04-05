@@ -41,7 +41,7 @@ Description here:<br><br>
 Description here:<br><br>
 
 **ModelData:isValid()**<br>
-Description here:Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.<br><br>
+Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.<br><br>
 
 **ModelData:typeName()**<br>
 Description here:Returns the class name of this object.<br><br>
