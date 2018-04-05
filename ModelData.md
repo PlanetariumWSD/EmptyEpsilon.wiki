@@ -44,7 +44,7 @@ Description here:<br><br>
 Check if this is still looking at a valid object. Returns false when the objects that this variable references is destroyed.<br><br>
 
 **ModelData:typeName()**<br>
-Description here:Returns the class name of this object.<br><br>
+Returns the class name of this object.<br><br>
 
 **ModelData:destroy()**<br>
-Description here:Removes this object from the game.<br><br>
+Removes this object from the game.<br><br>
