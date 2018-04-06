@@ -6,15 +6,20 @@ ShipTemplates are created when EmptyEpsilon is started. And used to fill the shi
 
 
 **ShipTemplate:setName(string name)**<br>
-Description here:<br><br>
+Use this to choose a name for a spaceship.<br>
+<u>Example:</u> template:setName(“Millenium Falcon”)
+<br><br>
 
 
 **ShipTemplate:setClass(string class_name, string sub_class_name)**<br>
-Set the class name, and subclass name for the ship. Used to divide ships into different classes.<br><br>
+Set the class name, and subclass name for the ship. Used to divide ships into different classes. Used similarly to the "setName(string name)" function.<br>
+<u>Example:</u> template:setClass(“Corvette”, “Destroyer”)
+<br><br>
 
 
 **ShipTemplate:setDescription(string description)**<br>
-Set the description shown for this ship in the science database.<br><br>
+Describes information about a spaceship, like a bio. This information can be viewed in the DATABASE, which is in the SCIENCE division.<br>
+<u>Example:</u> <!--template:setDescription([[This is a very small, but fast spaceship]]) --> <br><br> 
 
 
 **ShipTemplate:setType(TemplateType type)**<br>
