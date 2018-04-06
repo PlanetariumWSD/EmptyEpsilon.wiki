@@ -33,7 +33,7 @@ Add a function that can be called from the GM console. This can be used to creat
 
 
 **globalMessage(string)**<br> 
-Show a global message on the main screens of all active player ships.<br><br>
+Show a global message on the **main screens** of all active player ships.<br><br>
 
 
 **setBanner(string)**<br> 
