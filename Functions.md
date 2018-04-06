@@ -37,7 +37,7 @@ Show a global message on the **main screens** of all active player ships.<br><br
 
 
 **setBanner(string)**<br> 
-Show a scrolling banner containing this text on the cinematic and top down views.<br><br>
+Show a scrolling banner containing this text on the **cinematic** and **top down** views.<br><br>
 
 
 **getPlayerShip(index)**<br> 
