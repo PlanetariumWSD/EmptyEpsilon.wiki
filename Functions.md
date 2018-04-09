@@ -17,11 +17,11 @@ Add a function that can be called from the GM console. This can be used to creat
 
 
 **setCommsMessage(message)**<br>
- Sets the message/reply shown to the comms officer.<br><br>
+ Sets the message/reply shown to the comms officer. No known data.<br><br>
 
 
 **addCommsReply(message, function)**<br>
- Add a reply option for communications.<br><br>
+ Add a reply option for communications. No Known data.<br><br>
 
 
 **[require(string)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/require())**<br>
