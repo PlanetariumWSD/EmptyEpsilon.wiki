@@ -1,6 +1,6 @@
 [\Functions](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Functions)<br><br>
 
-getPlayerShip(Index)
+**getPlayerShip(Index)**
 
 **Description:**<br>
 Allows you to get any active player ship and store it in a variable. Use -1 or 1 to get the first ship, 2 to get the second, etc.<br><br>
