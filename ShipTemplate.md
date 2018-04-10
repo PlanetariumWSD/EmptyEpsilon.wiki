@@ -6,40 +6,45 @@ ShipTemplates are created when EmptyEpsilon is started. And used to fill the shi
 
 
 **ShipTemplate:setName(string name)**<br>
-Use this to choose a name for a spaceship.<br>
-<u>Example:</u> template:setName(“Millenium Falcon”)
+-Use this to choose a name for a spaceship.<br>
+<u>-Example:</u> template:setName(“Millenium Falcon”)
 <br><br>
 
 
 **ShipTemplate:setClass(string class_name, string sub_class_name)**<br>
-Set the class name, and subclass name for the ship. Used to divide ships into different classes. Used similarly to the "setName(string name)" function.<br>
-<u>Example:</u> template:setClass(“Corvette”, “Destroyer”)
+-Set the class name, and subclass name for the ship. Used to divide ships into different classes. Used similarly to the "setName(string name)" function.<br>
+<u>-Example:</u> template:setClass(“Corvette”, “Destroyer”)
 <br><br>
 
 
 **ShipTemplate:setDescription(string description)**<br>
-Describes information about a spaceship, like a bio. This information can be viewed in the DATABASE, which is in the SCIENCE division.<br>
-<u>Example:</u> <!--template:setDescription([[This is a very small, but fast spaceship]]) --> <br><br> 
+-Describes information about a spaceship, like a bio. This information can be viewed in the DATABASE, which is in the SCIENCE division.<br>
+<u>-Example:</u> <!--template:setDescription([[This is a very small, but fast spaceship]]) --> <br><br> 
 
 
 **ShipTemplate:setType(TemplateType type)**<br>
-Sets the type of template. Defaults to normal ships, so then it does not need to be set. Example: template:setType("ship"), template:setType("playership"), template:setType("station")<br><br>
+-Set what type of object the item is, such as a player spaceship, or a station.<br>
+<u>-Example:</u> template:setType("ship"), template:setType("playership"), template:setType("station")<br><br>
 
 
 **ShipTemplate:setDefaultAI(string default_ai_name)**<br>
-Set the default AI behaviour. EE has 3 types of AI coded into the game right now: "default", "fighter", "missilevolley"<br><br>
+-Set the default AI behaviour. EE has 3 types of AI coded into the game right now: "default", "fighter", and "missilevolley"<br><br>
 
 
 **ShipTemplate:setModel(string model_name)**<br>
-Set the 3D model to be used for this template. The model referers to data set in the model_data.lua file.<br><br>
+-Set the 3D model to be used for this template. The model corresponds with the data set in the model_data.lua file.<br>
+<u>-Example:</u> template:setModel(“battleship_destroyer_1_upgraded”)
+<br><br>
 
 
 **ShipTemplate:setDockClasses(std::vector<string> classes)**<br>
-Supply a list of ship classes that can be docked to this ship. setDockClasses("Starfighter") will allow all small starfighter type ships to dock with this ship.<br><br>
+-The parameters determine which ship classes are allowed to dock at certain places. These places typically include support and freighter ships.<br>
+<u>-Example:</u> template:setDockClasses(“Starfighter”, “Frigate”)
+<br><br>
 
 
 **ShipTemplate:setEnergyStorage(float energy_amount)**<br>
-Set the amount of energy available for this ship. Note that only player ships use energy. So setting this for anything else is useless.<br><br>
+-Set the amount of energy available for this ship. Note that only player ships use energy. So setting this for anything else is useless.<br><br>
 
 
 **ShipTemplate:setRepairCrewCount(int amount)**<br>
@@ -130,8 +135,12 @@ Description Here: <br><br>
 Description Here: <br><br>
 
 
-**ShipTemplate:setWeaponStorage(EMissileWeapons weapon, int amount)**<br>
-Description Here: <br><br>
+**ShipTemplate:setWeaponStorage(MissileWeapons weapon, int amount)**<br>
+-Give a spaceship a certain number of a certain weapon. Call this function multiple times per ship to add different types of weapons.<br>
+-MissleWeapons weapon: Type of weapon<br>
+-int amount: How many of that weapon <br>
+<u>-Example:</u> template:setWeaponStorage(“HVLI”, 12)
+<br><br>
 
 
 **ShipTemplate:addRoom(sf::Vector2i position, sf::Vector2i size)**<br>
