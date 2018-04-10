@@ -1,4 +1,4 @@
-[\Functions](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Functions)<br><br>
+[\Functions](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Functions)<br>
 
 **getPlayerShip(Index)**
 
