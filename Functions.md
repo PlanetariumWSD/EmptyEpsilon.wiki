@@ -40,7 +40,7 @@ Show a global message on the **main screens** of all active player ships.<br><br
 Show a scrolling banner containing this text on the **cinematic** and **top down** views.<br><br>
 
 
-**getPlayerShip(index)**<br> 
+**[getPlayerShip(index)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/getPlayerShip())**<br> 
 Return the player's ship, use -1 to get the first active player ship.<br><br>
 
 
