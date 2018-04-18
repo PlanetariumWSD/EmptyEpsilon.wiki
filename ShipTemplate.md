@@ -28,7 +28,8 @@ ShipTemplates are created when EmptyEpsilon is started. And used to fill the shi
 
 
 **ShipTemplate:setDefaultAI(string default_ai_name)**<br>
--Set the default AI behaviour. EE has 3 types of AI coded into the game right now: "default", "fighter", and "missilevolley"<br><br>
+-Set the default AI behaviour. EE has 3 types of AI coded into the game right now: "default", "fighter", and "missilevolley"<br>
+<u>-Example:</u> template:setDefaultAI('fighter')<br><br>
 
 
 **ShipTemplate:setModel(string model_name)**<br>
