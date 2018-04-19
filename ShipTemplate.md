@@ -45,7 +45,8 @@ ShipTemplates are created when EmptyEpsilon is started. And used to fill the shi
 
 
 **ShipTemplate:setEnergyStorage(float energy_amount)**<br>
--Set the amount of energy available for this ship. Note that only player ships use energy. So setting this for anything else is useless.<br><br>
+-Set the amount of energy available for this ship. Note that only player ships use energy. So setting this for anything else is useless.<br>
+<u>-Example:</u> template:setEnergyStorage(400)<br><br>
 
 
 **ShipTemplate:setRepairCrewCount(int amount)**<br>
