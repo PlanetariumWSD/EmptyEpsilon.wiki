@@ -50,7 +50,8 @@ ShipTemplates are created when EmptyEpsilon is started. And used to fill the shi
 
 
 **ShipTemplate:setRepairCrewCount(int amount)**<br>
-Description Here: <br><br>
+-Set the number of crew members available for a ship.<br>
+-<u>Example:</u> template:setRepairCrewAmount(2) <br><br>
 
 
 **ShipTemplate:setBeam(int index, float arc, float direction, float range, float cycle_time, float damage)**<br>
