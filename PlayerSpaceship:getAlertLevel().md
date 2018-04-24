@@ -1,6 +1,11 @@
 [\PlayerSpaceship](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/PlayerSpaceship)
 ##
-**PlayerSpaceship():getAlertLevel(level)**
+**PlayerSpaceship():getAlertLevel()**
 
 **DESCRIPTION:** <br>
-Returns an alert level of a player ship
+Returns the alert level of a player spaceship. Cpuships do not have an alert level. The returned values are strings, specifically the strings are "Normal", "YELLOW ALERT", and "RED ALERT
+
+**PARAMETERS:** <br>
+None
+
+**EXAMPLE SCRIPT:**
