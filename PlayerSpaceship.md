@@ -8,7 +8,7 @@ Description Here:<br><br>
 **PlayerSpaceship:getWaypointCount()**<br>
 Description Here:<br><br>
 
-**PlayerSpaceship:getAlertLevel()**<br>
+**[PlayerSpaceship:getAlertLevel()](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/PlayerSpaceship:getAlertLevel())**<br>
 Description Here:<br><br>
 
 **PlayerSpaceship:setShieldsActive(bool active)**<br>
