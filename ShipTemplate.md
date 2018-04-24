@@ -51,11 +51,12 @@ ShipTemplates are created when EmptyEpsilon is started. And used to fill the shi
 
 **ShipTemplate:setRepairCrewCount(int amount)**<br>
 -Set the number of crew members available for a ship.<br>
--<u>Example:</u> template:setRepairCrewAmount(2) <br><br>
+<u>-Example:</u> template:setRepairCrewAmount(2) <br><br>
 
 
 **ShipTemplate:setBeam(int index, float arc, float direction, float range, float cycle_time, float damage)**<br>
-Setup a beam weapon.<br><br>
+Setup a beam weapon and it's stats for a ship. Variables for index, arc, diraction, range, cycle time, and damage are all needed.<br>
+<u>-Example:</u> template:setBeam(0, 30, 0, 700.0, 4.0, 2)<br><br>
 
 
 **ShipTemplate:setBeamWeapon(int index, float arc, float direction, float range, float cycle_time, float damage)**<br>
