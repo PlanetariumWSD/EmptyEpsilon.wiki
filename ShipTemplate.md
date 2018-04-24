@@ -60,7 +60,7 @@ Setup a beam weapon and it's stats for a ship. Variables for index, arc, diracti
 
 
 **ShipTemplate:setBeamWeapon(int index, float arc, float direction, float range, float cycle_time, float damage)**<br>
-Setup a beam weapon.<br><br>
+Does the same thing as "ShipTemplate:setBeam". See above.<br><br>
 
 
 **ShipTemplate:setBeamWeaponTurret(int index, float arc, float direction, float rotation_rate)**<br>
