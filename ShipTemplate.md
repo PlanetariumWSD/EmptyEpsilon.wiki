@@ -55,7 +55,7 @@ ShipTemplates are created when EmptyEpsilon is started. And used to fill the shi
 
 
 **ShipTemplate:setBeam(int index, float arc, float direction, float range, float cycle_time, float damage)**<br>
-Setup a beam weapon and it's stats for a ship. Variables for index, arc, diraction, range, cycle time, and damage are all needed.<br>
+Setup a beam weapon and it's stats for a ship. Variables for index, arc, dirEction, range, cycle time, and damage are all needed.<br>
 <u>-Example:</u> template:setBeam(0, 30, 0, 700.0, 4.0, 2)<br><br>
 
 
