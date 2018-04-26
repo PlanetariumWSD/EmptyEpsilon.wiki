@@ -108,7 +108,8 @@ Set the amount of starting hull<br><br>
 
 
 **ShipTemplate:setShields(std::vector<float> values)**<br>
-Set the shield levels, amount of parameters defines the amount of shields. (Up to a maximum of 8 shields) Example: setShieldData(400) setShieldData(100, 80) setShieldData(100, 50, 50)<br><br>
+Set the shield levels, amount of parameters defines the amount of shields. (Up to a maximum of 8 shields)<br>
+<u>-Example:</u> setShieldData(400) setShieldData(100, 80) setShieldData(100, 50, 50)<br><br>
 
 
 **ShipTemplate:setSpeed(float impulse, float turn, float acceleration)**<br>
@@ -124,11 +125,13 @@ Set the warp speed for warp level 1 for this ship. Setting this will indicate th
 
 
 **ShipTemplate:setSharesEnergyWithDocked(bool enabled)**<br>
-Set if this ship shares energy with docked ships. Example: template:setSharesEnergyWithDocked(false)<br><br>
+Set if this ship shares energy with docked ships.<br>
+<u>-Example:</u> template:setSharesEnergyWithDocked(false)<br><br>
 
 
 **ShipTemplate:setJumpDrive(bool enabled)**<br>
-Set if this ship has a jump drive. Example: template:setJumpDrive(true)<br><br>
+Set if this ship has a jump drive.<br>
+<u>Example:</u> template:setJumpDrive(true)<br><br>
 
 
 **ShipTemplate:setJumpDriveRange(float min, float max)**<br>
