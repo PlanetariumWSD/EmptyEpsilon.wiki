@@ -12,5 +12,5 @@ None
 backup = CpuShip():setShipTemplate("Fighter"):setFaction("Human Navy"):orderIdle() <br>
 player = PlayerSpaceship():setShipTemplate("Stalker R7"):setFaction("Human Navy") <br>
 if player:getAlertLevel() == "RED ALERT" then <br>
-### backup:orderDefendTarget(player) <br>
+backup:orderDefendTarget(player) <br>
 end
