@@ -9,8 +9,8 @@ Returns the alert level of a player spaceship. Cpuships do not have an alert lev
 None
 
 **EXAMPLE SCRIPT:**
-backup = CpuShip():setShipTemplate("Fighter"):setFaction("Human Navy"):orderIdle()
-player = PlayerSpaceship():setShipTemplate("Stalker R7"):setFaction("Human Navy")
-if player:getAlertLevel() == "RED ALERT" then
-     backup:orderDefendTarget(player)
+backup = CpuShip():setShipTemplate("Fighter"):setFaction("Human Navy"):orderIdle() <br>
+player = PlayerSpaceship():setShipTemplate("Stalker R7"):setFaction("Human Navy") <br>
+if player:getAlertLevel() == "RED ALERT" then <br>
+     backup:orderDefendTarget(player) <br>
 end
