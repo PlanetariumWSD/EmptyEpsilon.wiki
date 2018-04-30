@@ -80,11 +80,12 @@ Description Here: <br><br>
 
 
 **ShipTemplate:setTubes(int amount, float load_time)**<br>
-Set the amount of missile tubes, limited to a maximum of 16.<br><br>
+Set the amount of missile tubes, limited to a maximum of 16.<br>
+<u>-Example:</u> template:setTubes(16)<br><br>
 
 
 **ShipTemplate:setTubeLoadTime(int index, float load_time)**<br>
-Description Here: <br><br>
+Set how long it takes for a new weapon to load. Index indicates the tube number, load_time is the actual time. <br><br>
 
 
 **ShipTemplate:weaponTubeAllowMissle(int index, EMissileWeapons type)**<br>
@@ -121,7 +122,8 @@ Sets the combat maneuver power of this ship.<br><br>
 
 
 **ShipTemplate:setWarpSpeed(float warp)**<br>
-Set the warp speed for warp level 1 for this ship. Setting this will indicate that this ship has a warpdrive. (normal value is 1000)<br><br>
+Set the warp speed for warp level 1 for this ship. Setting this will indicate that this ship has a warpdrive. (normal value is 1000)<br>
+<u>-Example:</u> template:setWarpSpeed(1000)<br>
 
 
 **ShipTemplate:setSharesEnergyWithDocked(bool enabled)**<br>
@@ -135,7 +137,8 @@ Set if this ship has a jump drive.<br>
 
 
 **ShipTemplate:setJumpDriveRange(float min, float max)**<br>
-Description Here: <br><br>
+Set the minimum AND maximum distances that a ship can travel using warp drive. <br>
+<u>-Example:</u> template:setJumpDriveRange(10.0,50.0)<br><br>
 
 
 **ShipTemplate:setCloaking(bool enabled)**<br>
