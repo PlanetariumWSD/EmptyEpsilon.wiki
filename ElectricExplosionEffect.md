@@ -3,6 +3,6 @@
 Subclass of: SpaceObject<br><br><br>
 
 
-
-ElectricExplosionEffect is a visible electrical explosion, as seen from EMP missiles Example: ElectricExplosionEffect():setPosition(500,5000):setSize(20)
-ElectricExplosionEffect:setSize(float size)
+**ElectricExplosionEffect:setSize(float size)**<br>
+ElectricExplosionEffect is a visible electrical explosion, as seen from EMP missiles.<br>
+<u>-Example:</u> electricExplosionEffect:setSize(20)
