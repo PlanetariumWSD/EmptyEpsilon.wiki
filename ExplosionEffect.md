@@ -3,7 +3,6 @@
 Subclass of: SpaceObject<br><br><br>
 
 
-
+**ExplosionEffect:setSize(float size)**<br>
 ExplosionEffect is a visible explosion, like from nukes, missiles, ship destruction, etc... <br>
-Example: ExplosionEffect():setPosition(500,5000):setSize(20)
-ExplosionEffect:setSize(float size)
+<u>-Example:</u> explosionEffect:setSize(20)
