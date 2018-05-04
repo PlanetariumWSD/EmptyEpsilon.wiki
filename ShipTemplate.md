@@ -1,7 +1,7 @@
 [\Table of Contents](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)
 ## ShipTemplate
 
-ShipTemplates are created when EmptyEpsilon is started. And used to fill the ship starting statistics, and other information.<br><br><br>
+ShipTemplates are created when EmptyEpsilon is started, and are used to fill the ship starting statistics, and other information.<br><br><br>
 
 
 
@@ -97,7 +97,8 @@ Description Here: <br><br>
 
 
 **ShipTemplate:setWeaponTubeExclusiveFor(int index, EMissileWeapons type)**<br>
-Description Here: <br><br>
+Specify which tubes can hold which weapons. Only the weapon listed will be allowed to be loaded in that specific tube. <br>
+<u>-Example:</u> template:setWeaponExclusiveFor(0, "HVLI") <br><br>
 
 
 **ShipTemplate:setTubeDirection(int index, float direction)**<br>
@@ -123,7 +124,7 @@ Sets the combat maneuver power of this ship.<br><br>
 
 **ShipTemplate:setWarpSpeed(float warp)**<br>
 Set the warp speed for warp level 1 for this ship. Setting this will indicate that this ship has a warpdrive. (normal value is 1000)<br>
-<u>-Example:</u> template:setWarpSpeed(1000)<br>
+<u>-Example:</u> template:setWarpSpeed(1000)<br><br>
 
 
 **ShipTemplate:setSharesEnergyWithDocked(bool enabled)**<br>
@@ -142,7 +143,8 @@ Set the minimum AND maximum distances that a ship can travel using warp drive. <
 
 
 **ShipTemplate:setCloaking(bool enabled)**<br>
-Description Here: <br><br>
+Set if this ship has cloaking abilities. Set to true if it does, set to false if it doesn't. <br>
+<u>-Example:</u> template:setCloaking(true)<br><br>
 
 
 **ShipTemplate:setWeaponStorage(MissileWeapons weapon, int amount)**<br>
