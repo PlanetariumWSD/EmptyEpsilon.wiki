@@ -19,7 +19,7 @@ ShipTemplates are created when EmptyEpsilon is started, and are used to fill the
 
 **ShipTemplate:setDescription(string description)**<br>
 -Describes information about a spaceship, like a bio. This information can be viewed in the DATABASE, which is in the SCIENCE division.<br>
-<u>-Example:</u> <!--template:setDescription([[This is a very small, but fast spaceship]]) --> <br><br> 
+<u>-Example:</u> template:setDescription("This is a very small, but fast spaceship.")<br><br> 
 
 
 **ShipTemplate:setType(TemplateType type)**<br>
