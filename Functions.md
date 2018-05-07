@@ -72,11 +72,11 @@ Return the long range radar range, normally 30.000, but can be configured per ga
 Play a sound file on the server. Will work with any file supported by SFML (.wav, .ogg, .flac) Note that the sound is only played on the server. Not on any of the clients.<br><br>
 
 
-**random**<br>
+**[random](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/iRandom()-and-Random())**<br>
 random(min_value, max_value) Generate a random number between the min and max value.<br><br>
 
 
-**irandom**<br>
+**[irandom](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/iRandom()-and-Random())**<br>
 random(min_value, max_value) Generate a random number between the min and max value.<br><br>
 
 
