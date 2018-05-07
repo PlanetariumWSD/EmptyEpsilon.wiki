@@ -89,11 +89,13 @@ Set how long it takes for a new weapon to load. Index indicates the tube number,
 
 
 **ShipTemplate:weaponTubeAllowMissle(int index, EMissileWeapons type)**<br>
-Description Here: <br><br>
+Allow a specific type of weapon in a specific number tube. Index indicates the tube number. <br>
+<u>-Example:</u> template:weaponTubeAllowMissle(0, "HVLI") <br><br>
 
 
 **ShipTemplate:weaponTubeDisallowMissle(int index, EMissileWeapons type)**<br>
-Description Here: <br><br>
+Disallow a specific type of weapon in a specific number tube. Index indicates the tube number.<br>
+<u>-Example:</u> template:weaponTubeDisallowMissle(1, "HVLI") <br><br>
 
 
 **ShipTemplate:setWeaponTubeExclusiveFor(int index, EMissileWeapons type)**<br>
