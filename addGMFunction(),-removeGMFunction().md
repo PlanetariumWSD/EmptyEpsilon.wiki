@@ -1,7 +1,7 @@
 [\Functions](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Functions)
 
 **addGMFunction(name, function)**
-**removeGMFunction(name)**
+**,  removeGMFunction(name)**
 
 **Description:**<br>
 Adds a button to the Game Master's console that runs a function. Has to be in the init function.
@@ -25,7 +25,7 @@ end<br><br>
 **removeGMFunction(name)**<br>
 
 **Description:**<br>
-Removes a button from the GM's console.<br><br>
+Removes a button from the GM's console. Function name is case sensitive!<br><br>
 
 **Parameters:**<br>
 #1: name -> The name of the button you want to remove. Has to be exactly like the name of the button.<br>
