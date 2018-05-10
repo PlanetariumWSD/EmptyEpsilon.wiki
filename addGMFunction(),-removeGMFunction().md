@@ -3,8 +3,7 @@
 **addGMFunction(name, function)**
 
 **Description:**<br>
-Adds a button to the Game Master's console that runs a function.
-<br>
+Adds a button to the Game Master's console that runs a function.<br>
 
 **Parameters:**<br>
 #1: name -> What words will appear on the button. Has to be unique<br>
@@ -17,13 +16,13 @@ function<br>
 addGMFunction("Spawn Enemy", function()<br>
         ship = CpuShip():setTemplate(Atlantis):setFaction(Kraylor)<br>
 end)<br>
-<br>
+<br><br>
 
 
 **removeGMFunction(name)**<br>
 
 **Description:**<br>
-Removes a button from the GM's console. Function name is case sensitive!<br><br>
+Removes a button from the GM's console. Function name is case sensitive!<br>
 
 **Parameters:**<br>
 #1: name -> The name of the button you want to remove. Has to be exactly like the name of the button.<br>
