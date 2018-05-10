@@ -26,7 +26,7 @@ Removes a button from the GM's console. Function name is case sensitive!<br>
 
 **Parameters:**<br>
 #1: name -> The name of the button you want to remove. Has to be exactly like the name of the button.<br>
-"string"<br><br>
+"string"<br>
 
 **Example Script:**<br>
 removeGMFunction("Spawn Enemy")<br>
