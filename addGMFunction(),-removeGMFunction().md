@@ -4,22 +4,21 @@
 **,  removeGMFunction(name)**
 
 **Description:**<br>
-Adds a button to the Game Master's console that runs a function. Has to be in the init function.
+Adds a button to the Game Master's console that runs a function.
 <br>
 
 **Parameters:**<br>
-#1: name -> what words on the button will appear. Has to be unique<br>
-"string" -> The Name of the button.<br>
+#1: name -> What words will appear on the button. Has to be unique<br>
+"string" -> The name of the button.<br>
 
 #2: function -> what you want the button to do.<br>
 function<br>
 
 **Example Script**<br>
-function init()<br>
 addGMFunction("Spawn Enemy", function()<br>
         ship = CpuShip():setTemplate(Atlantis):setFaction(Kraylor)<br>
 end)<br>
-end<br><br>
+<br>
 
 
 **removeGMFunction(name)**<br>
@@ -32,7 +31,6 @@ Removes a button from the GM's console. Function name is case sensitive!<br><br>
 "string"<br><br>
 
 **Example Script:**<br>
-function init()<br>
 removeGMFunction("Spawn Enemy")<br>
 end<br>
 
