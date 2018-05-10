@@ -1,7 +1,6 @@
 [\Functions](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Functions)
 
 **addGMFunction(name, function)**
-**,  removeGMFunction(name)**
 
 **Description:**<br>
 Adds a button to the Game Master's console that runs a function.
