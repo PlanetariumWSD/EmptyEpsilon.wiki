@@ -11,7 +11,7 @@ Adds a button to the Game Master's console that runs a function.
 #1: name -> What words will appear on the button. Has to be unique<br>
 "string" -> The name of the button.<br>
 
-#2: function -> what you want the button to do.<br>
+#2: function -> What you want the button to do.<br>
 function<br>
 
 **Example Script**<br>
