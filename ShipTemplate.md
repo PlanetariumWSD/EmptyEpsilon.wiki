@@ -14,23 +14,32 @@ Parameters:<br>
 
 
 **ShipTemplate:setClass(string class_name, string sub_class_name)**<br>
--Set the class name, and subclass name for the ship. Used to divide ships into different classes. Used similarly to the "setName(string name)" function.<br>
+-Set the class name, and subclass name for the ship. Used to divide ships into different classes.<br>
+Paramaters:<br>
+#1) string class_name -> the name of the ship class that this particular ship belongs to.<br>
+#2) string sub_class_name -> the name of the SUB class that this particular ship belongs to.<br>
 <u>-Example:</u> template:setClass(“Corvette”, “Destroyer”)
 <br><br>
 
 
 **ShipTemplate:setDescription(string description)**<br>
 -Describes information about a spaceship, like a bio. This information can be viewed in the DATABASE, which is in the SCIENCE division.<br>
+Parameters:<br>
+#1) string description -> The description of a ship. Can be however long you want.<br>
 <u>-Example:</u> template:setDescription("This is a very small, but fast spaceship.")<br><br> 
 
 
 **ShipTemplate:setType(TemplateType type)**<br>
 -Set what type of object the item is, such as a player spaceship, or a station.<br>
-<u>-Example:</u> template:setType("ship"), template:setType("playership"), template:setType("station")<br><br>
+Parameters:<br>
+#1) TemplateType type -> the type of object. This includes AI ships, player ships, and stations.<br>
+<u>-Example:</u>template:setType("playership")<br><br>
 
 
 **ShipTemplate:setDefaultAI(string default_ai_name)**<br>
--Set the default AI behaviour. EE has 3 types of AI coded into the game right now: "default", "fighter", and "missilevolley"<br>
+-Set the default AI behaviour. Empty Epsilon has 3 types of AI coded into the game right now: "default", "fighter", and "missilevolley"<br>
+Parameters:<br>
+#1) string default_ai_name -> the name of the AI type, enclosed in quotations.<br>
 <u>-Example:</u> template:setDefaultAI('fighter')<br><br>
 
 
