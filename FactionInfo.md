@@ -15,7 +15,7 @@ Parameters:<br>
 #3) int b -> This is the blue scale of the color. This is put in as an integer.<br><br>
 
 **FactionInfo:setDescription(string description)**<br>
-Description Here:<br>In the science db, this will be displayed, for a description of each race or faction.<br>
+Description Here:<br>In the science database, this will be displayed as a description of each race or faction.<br>
 Parameters:<br>
 #1) string description -> This is put in as an string/word, this is different _[[...]]_, This will be read by the science db panel.<br><br>
 
