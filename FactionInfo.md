@@ -22,12 +22,12 @@ Parameters:<br>
 **FactionInfo:setEnemy(P<FactionInfo> other)**<br>
 Description Here:<br>This is how to set said faction as an enemy to another faction.<br>
 Parameters:<br>
-#1) P<FactionInfo> other -> This will be the name of another faction (the string name!)
+#1) P<FactionInfo> other -> This will be the name of another faction (the string name!)<br><br>
 
 **FactionInfo:setFriendly(P<FactionInfo> other)**<br>
 Description Here:<br>This is how to set said faction as a friend to another faction.<br>
 Parameters:<br>
-#1) P<FactionInfo> other -> This will be the name of another faction (the string name!)
+#1) P<FactionInfo> other -> This will be the name of another faction (the string name!)<br><br>
 
 **FactionInfo:isValid()**<br>
 Descritpion:<br>Check if this is still looking at a valid object. Returns false when the ojects that this variable references is destroyed.<br>
