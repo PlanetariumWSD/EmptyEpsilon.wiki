@@ -7,6 +7,8 @@ ShipTemplates are created when EmptyEpsilon is started, and are used to fill the
 
 **ShipTemplate:setName(string name)**<br>
 -Use this to choose a name for a spaceship.<br>
+Parameters:<br>
+#1) string name -> the name of the spaceship, enclosed in quotations, as shown in the example.  <br>
 <u>-Example:</u> template:setName(“Millenium Falcon”)
 <br><br>
 
