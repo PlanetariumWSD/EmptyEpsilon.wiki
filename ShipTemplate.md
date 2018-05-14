@@ -45,6 +45,8 @@ Parameters:<br>
 
 **ShipTemplate:setModel(string model_name)**<br>
 -Set the 3D model to be used for this template. The model corresponds with the data set in the model_data.lua file.<br>
+Parameters:<br>
+#1) string model_name -> the file name of the template you want to use for the ship.<br>
 <u>-Example:</u> template:setModel(“battleship_destroyer_1_upgraded”)
 <br><br>
 
@@ -57,16 +59,28 @@ Parameters:<br>
 
 **ShipTemplate:setEnergyStorage(float energy_amount)**<br>
 -Set the amount of energy available for this ship. Note that only player ships use energy. So setting this for anything else is useless.<br>
+Paramaters:<br>
+#1) float energy_amount -> the amount of energy available for a ship. Can be a whole or decimal number.<br>
 <u>-Example:</u> template:setEnergyStorage(400)<br><br>
 
 
 **ShipTemplate:setRepairCrewCount(int amount)**<br>
 -Set the number of crew members available for a ship.<br>
+Paramaters:<br>
+#1) int amount -> the number of crew members.<br>
 <u>-Example:</u> template:setRepairCrewAmount(2) <br><br>
 
 
 **ShipTemplate:setBeam(int index, float arc, float direction, float range, float cycle_time, float damage)**<br>
-Setup a beam weapon and it's stats for a ship. Variables for index, arc, dirEction, range, cycle time, and damage are all needed.<br>
+Setup a beam weapon and it's stats for a ship. Variables for index, arc, direction, range, cycle time, and damage are all needed.<br>
+Paramaters:<br>
+#1) int index -> the beam number. Remember, the first beam is represented by "0" in programming.<br>
+#2) float arc -> the arc length that a beam is activated in.<br>
+#3) float direction -> how long the beam can reach. Think of this like the radius of a circle.<br>
+#4) float range -> <br>
+#5) float cycle_time -> <br>
+#6) float damage - > how much damage this beam weapon does.<br>
+
 <u>-Example:</u> template:setBeam(0, 30, 0, 700.0, 4.0, 2)<br><br>
 
 
