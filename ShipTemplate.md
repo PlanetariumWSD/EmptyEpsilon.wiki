@@ -80,7 +80,6 @@ Paramaters:<br>
 #4) float range -> <br>
 #5) float cycle_time -> <br>
 #6) float damage - > how much damage this beam weapon does.<br>
-
 <u>-Example:</u> template:setBeam(0, 30, 0, 700.0, 4.0, 2)<br><br>
 
 
