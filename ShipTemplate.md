@@ -106,15 +106,22 @@ Description Here: <br><br>
 
 **ShipTemplate:setTubes(int amount, float load_time)**<br>
 Set the amount of missile tubes, limited to a maximum of 16.<br>
+Parameters:<br>
+#1) int amount -> the number of missile tubes on this ship.<br>
+#2) float load_time -> how long it takes for a weapon to load in these tubes.<br>
 <u>-Example:</u> template:setTubes(16)<br><br>
 
 
 **ShipTemplate:setTubeLoadTime(int index, float load_time)**<br>
-Set how long it takes for a new weapon to load. Index indicates the tube number, load_time is the actual time. <br><br>
+Set how long it takes for a new weapon to load. Index indicates the tube number, load_time is the actual time. <br>
+Parameters:<br>
+#1) int index -> specifies what tube is being modified.<br>
+#2) float load_time - > how long it takes for a weapon to load in this tube.<br><br>
 
 
 **ShipTemplate:weaponTubeAllowMissle(int index, EMissileWeapons type)**<br>
 Allow a specific type of weapon in a specific number tube. Index indicates the tube number. <br>
+Parameters:<br>
 <u>-Example:</u> template:weaponTubeAllowMissle(0, "HVLI") <br><br>
 
 
