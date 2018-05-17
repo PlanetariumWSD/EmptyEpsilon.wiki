@@ -14,7 +14,8 @@ Sets the absolute rotation of this object. In degrees.<br><br>
 
 
 **SpaceObject:getPosition()**<br>
-Gets the position of this object, returns x, y Example: local x, y = obj:getPosition()<br><br>
+Gets the position of this object, returns x, y.<br>
+<u>-Example</u>: local x, y = obj:getPosition()<br><br>
 
 
 **SpaceObject:getRotation()**<br>
