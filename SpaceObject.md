@@ -50,7 +50,8 @@ Sets the faction to which this object belongs. Requires a index in the faction l
 
 
 **SpaceObject:getFactionId()**<br>
-Gets the index in the faction list from this object. Can be used in combination with setFactionId to make sure two objects have the same faction. Example: other:setFactionId(obj:getFactionId())<br><br>
+Gets the index in the faction list from this object. Can be used in combination with setFactionId to make sure two objects have the same faction.<br>
+<u>-Example:</u> other:setFactionId(obj:getFactionId())<br><br>
 
 
 **SpaceObject:setCommsScript(string script_name)**<br>
@@ -74,7 +75,8 @@ Set a custom callsign for this object. Objects get assigned random callsigns at 
 
 
 **SpaceObject:getCallSign()**<br>
-Description Here: <br><br>
+Call this function for a space object's call sign to appear on screen.<br>
+<u>-Example:</u> player:getCallSign()<br><br>
 
 
 **SpaceObject:areEnemiesInRange(float range)**<br>
