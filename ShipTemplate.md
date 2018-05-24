@@ -84,7 +84,7 @@ Paramaters:<br>
 
 
 **ShipTemplate:setBeamWeapon(int index, float arc, float direction, float range, float cycle_time, float damage)**<br>
-Does the same thing as "ShipTemplate:setBeam". See above.<br><br>
+Does the same thing as "ShipTemplate:setBeam". See above ^<br><br>
 
 
 **ShipTemplate:setBeamWeaponTurret(int index, float arc, float direction, float rotation_rate)**<br>
