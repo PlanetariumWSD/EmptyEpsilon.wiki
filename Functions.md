@@ -28,7 +28,7 @@ Add a function that can be called from the GM console. This can be used to creat
  Run the script with the given filename in the same context as the current running script.<br><br>
 
 
-**victory(Faction Name)**<br>
+**[victory(Faction Name)](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/victory())**<br>
  Called with a faction name as a parameter, sets a certain faction as victor and ends the game.<br><br>
 
 
