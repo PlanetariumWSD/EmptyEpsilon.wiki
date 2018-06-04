@@ -8,7 +8,7 @@ Create a wormhole that will teleport anything to another area<br><br>
 **Parameters:**<br>
 #1) setPosition(x,y) -> This will place the wormhole in a certain location.<br><br>
 #2) setTargetPosition(x,y) -> This will tell where to teleport the object to.<br><br>
-#Note) sf: :Vector2f v -> This is the variable that used to be in place of x,y.<br><br>
+#Note) sf: :Vector2f v -> This is the variable that is used to be in place of x,y.<br><br>
 
 **Sample Script:**<br>
 `function init()`<br>
