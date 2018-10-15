@@ -2,13 +2,13 @@
 ## FactionInfo
 
 **FactionInfo:setName(string name)**<br>
-Description here:<br>This is how you will set the name of the faction, this is also how to reference the faction in script.<br>
+This is how you will set the name of the faction. This is also how to reference the faction in script.<br>
 Parameters:<br>
-#1) string name -> This is entered as a word, as in _"name"_. You will use this word to reference the faction in script 
+#1) string name -> This is entered as a word, as in _"name"_. You will use this word to reference the faction in script. 
 <br><br>
 
 **FactionInfo:setGMColor(int r, int g, int b)**<br>
-Description Here:<br>This is how to set the color of the indicator for each faction.<br>
+This is how to set the color of the indicator for each faction.<br>
 Parameters:<br>
 #1) int r -> This is the red scale of the color. This is put in as an integer.<br>
 #2) int g -> This is the green scale of the color. This is put in as an integer.<br>
