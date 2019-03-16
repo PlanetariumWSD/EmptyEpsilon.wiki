@@ -7,7 +7,7 @@ Add a custom crew console button that runs a function.
 
 **PARAMETERS:** <br>
 #1) _ECrewPosition position_ -> what console gets the button. <br>
-"string"-> Relay, Helms, Weapons, Engineering (also shows on Engineering+), Single (Single Pilot)  
+"string"-> Relay, Helms, Weapons, Engineering (also shows on Engineering+), Single (Single Pilot), Database 
 note: invalid-> Science, DamageControl, Tactical, Operations
 
 #2) _string name _-> Internal script object name of the button. <br>
