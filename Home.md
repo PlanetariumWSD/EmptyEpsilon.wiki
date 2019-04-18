@@ -4,4 +4,4 @@ This is a student project and it's mission is to make mission writing easier for
 
 **[Script Reference Guide](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/Script-Reference-Guide)**
 
-**[3D Model PACK File Directory](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/File-Directory-for-3D-Model-Sealed-PACK-file)**
+**[3D Model PACK File Directory](https://github.com/PlanetariumWSD/EmptyEpsilon/wiki/File-Directory-for-3D-Model-Sealed-PACK-file.)**
